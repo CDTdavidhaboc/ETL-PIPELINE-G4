@@ -1,32 +1,32 @@
 {
-  "run_id": "TR-20261129-0602CB",
-  "parent_run_id": "NOT_RETURNED_BY_EXTRACTOR",
-  "batch_id": "BATCH-20261129-40AF7D",
+  "run_id": "TR-20261129-E3C8F7",
+  "parent_run_id": "EXT-20261129-F05069",
+  "batch_id": "BATCH-20261129-99DC76",
   "batch_window": "Full available source data",
   "table_name": [
     "products",
     "sales",
     "paint_analysis"
   ],
-  "start_timestamp": "2026-11-29T01:57:09+00:00",
-  "end_timestamp": "2026-11-29T01:57:10+00:00",
-  "status": "MANUAL_REVIEW",
-  "records_read": 132,
-  "records_output": 34,
-  "records_rejected": 98,
-  "records_modified": 25,
+  "start_timestamp": "2026-11-29T11:55:00+00:00",
+  "end_timestamp": "2026-11-29T11:55:01+00:00",
+  "status": "SUCCESS",
+  "records_read": 1400,
+  "records_output": 1400,
+  "records_rejected": 0,
+  "records_modified": 919,
   "dataset_metrics": {
     "products": {
-      "records_read": 53,
-      "records_output": 0,
-      "records_rejected": 53,
-      "records_modified": 0
+      "records_read": 579,
+      "records_output": 579,
+      "records_rejected": 0,
+      "records_modified": 98
     },
     "sales": {
-      "records_read": 54,
-      "records_output": 9,
-      "records_rejected": 45,
-      "records_modified": 0
+      "records_read": 796,
+      "records_output": 796,
+      "records_rejected": 0,
+      "records_modified": 796
     },
     "paint_analysis": {
       "records_read": 25,
@@ -65,14 +65,14 @@
     "paint_analysis.record_reconciliation": "PASS",
     "products.generated_ids": "PASS",
     "sales.generated_ids": "PASS",
-    "rejection_rate": "WARNING"
+    "rejection_rate": "PASS"
   },
   "error_message": "N/A",
   "error_code": "N/A",
-  "duration_seconds": 1.209,
+  "duration_seconds": 0.558,
   "code_version": "1.4.0",
   "rules_version": "1.4.0",
   "log_retention_days": 30,
   "transformation_log": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\logs\\transformation.log",
-  "quarantine_file": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\transformation\\output\\quarantine.csv"
+  "quarantine_file": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\extraction\\output\\quarantine.csv"
 }

@@ -368,13 +368,21 @@ DDL_STATEMENTS = [
     );
     """,
     """
-    CREATE VIEW IF NOT EXISTS dim_product AS
+    DROP VIEW IF EXISTS dim_product;
+    """,
+    """
+    CREATE VIEW dim_product AS
     SELECT
         product_key,
         product_id,
         product_name,
         unit_purchase_price,
         estimated_price_php,
+        CASE
+            WHEN estimated_price_php IS NOT NULL AND unit_purchase_price IS NOT NULL
+            THEN ROUND(estimated_price_php - unit_purchase_price, 2)
+            ELSE NULL
+        END AS unit_margin_php,
         stocks,
         category,
         brand,
@@ -416,6 +424,31 @@ DDL_STATEMENTS = [
         transformation_run_id,
         loaded_at
     FROM paint_analysis_table;
+    """,
+    """
+    CREATE VIEW IF NOT EXISTS agg_seasonal_sales AS
+    SELECT
+        batch_id,
+        season,
+        COUNT(*) AS transaction_count,
+        COALESCE(SUM(quantity), 0) AS total_quantity,
+        ROUND(COALESCE(SUM(unit_sold), 0), 2) AS total_sales_php
+    FROM sales_table
+    GROUP BY batch_id, season;
+    """,
+    """
+    CREATE VIEW IF NOT EXISTS agg_product_sales AS
+    SELECT
+        batch_id,
+        product_key,
+        product,
+        brand,
+        category,
+        COUNT(*) AS transaction_count,
+        COALESCE(SUM(quantity), 0) AS total_quantity,
+        ROUND(COALESCE(SUM(unit_sold), 0), 2) AS total_sales_php
+    FROM sales_table
+    GROUP BY batch_id, product_key, product, brand, category;
     """,
 ]
 

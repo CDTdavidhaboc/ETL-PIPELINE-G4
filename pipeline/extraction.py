@@ -37,6 +37,10 @@ sys.dont_write_bytecode = True
 PIPELINE_DIR = Path(__file__).resolve().parent        # pipeline/
 CSV_DIR = PIPELINE_DIR / "CSV"                        # pipeline/CSV/
 PROJECT_ROOT = PIPELINE_DIR.parent                    # ETL-PIPELINE-G4/
+
+# --- INPUT CSV FILES TO SCAN (change filenames here only) ---
+PRODUCTS_CSV_FILE = "All Products - Cleaned.csv"
+SALES_CSV_FILE = "GPC_Sales - make equal.csv"
 LOG_DIR = PROJECT_ROOT / "logs"
 LOG_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -346,6 +350,7 @@ def validate_and_quarantine_products(
     df: pd.DataFrame,
     batch_id: str,
     quarantine: list[dict[str, Any]],
+    rule_violations: list[dict[str, str]],
 ) -> tuple[pd.DataFrame, int]:
     """Validate extracted products rows and quarantine invalid records."""
     if df.empty:
@@ -360,13 +365,13 @@ def validate_and_quarantine_products(
 
     for pos, (idx, row) in enumerate(df.iterrows()):
         source_row = pos + 2
-        rejection: tuple[str, str] | None = None
+        violations: list[tuple[str, str]] = []
 
         prod_name = row.get(name_col) if name_col else None
         if is_blank(prod_name):
-            rejection = ("C-02", "Missing required product name")
+            violations.append(("C-02", "Missing required product name"))
         elif is_unknown_product(prod_name):
-            rejection = ("C-02", "Unknown or placeholder product name")
+            violations.append(("C-02", "Unknown or placeholder product name"))
 
         for col_name, label in [(cost_col, "unit_purchase_price"), (price_col, "estimated_price_php")]:
             if not col_name:
@@ -374,13 +379,17 @@ def validate_and_quarantine_products(
             raw_val = row.get(col_name)
             dec_val = as_decimal(raw_val)
             if not is_blank(raw_val) and is_missing_scalar(dec_val):
-                rejection = rejection or ("C-03", f"Invalid decimal value in {label}")
+                violations.append(("C-03", f"Invalid decimal value in {label}"))
             elif not is_missing_scalar(dec_val) and dec_val < 0:
-                rejection = rejection or ("C-03", f"Negative value in {label}")
+                violations.append(("C-03", f"Negative value in {label}"))
 
-        if rejection:
+        if violations:
             rejected += 1
-            add_quarantine(quarantine, batch_id, "products", source_row, row.to_dict(), *rejection)
+            for r_id, reason in violations:
+                rule_violations.append({"source_dataset": "products", "rule_id": r_id, "quarantine_reason": reason})
+            combined_rules = ", ".join(dict.fromkeys(r for r, _ in violations))
+            combined_reasons = "; ".join(reason for _, reason in violations)
+            add_quarantine(quarantine, batch_id, "products", source_row, row.to_dict(), combined_rules, combined_reasons)
         else:
             valid_indices.append(idx)
 
@@ -392,6 +401,7 @@ def validate_and_quarantine_sales(
     valid_products_df: pd.DataFrame,
     batch_id: str,
     quarantine: list[dict[str, Any]],
+    rule_violations: list[dict[str, str]],
 ) -> tuple[pd.DataFrame, int]:
     """Validate extracted sales rows and quarantine invalid records."""
     if df.empty:
@@ -417,45 +427,49 @@ def validate_and_quarantine_sales(
 
     for pos, (idx, row) in enumerate(df.iterrows()):
         source_row = pos + 2
-        rejection: tuple[str, str] | None = None
+        violations: list[tuple[str, str]] = []
 
         brand_val = row.get(brand_col) if brand_col else None
         if is_unspecified_brand(brand_val):
-            rejection = ("C-02", "Missing or unspecified brand")
+            violations.append(("C-02", "Missing or unspecified brand"))
 
         prod_val = row.get(prod_col) if prod_col else None
         if is_blank(prod_val):
-            rejection = rejection or ("C-02", "Missing product reference")
+            violations.append(("C-02", "Missing product reference"))
         elif is_unknown_product(prod_val):
-            rejection = rejection or ("C-05", "Unknown or placeholder product in sales")
+            violations.append(("C-05", "Unknown or placeholder product in sales"))
         elif normalize_product_key(prod_val) not in valid_product_keys:
-            rejection = rejection or ("C-05", "Sales product does not match a Product record")
+            violations.append(("C-05", "Sales product does not match a Product record"))
 
         if qty_col:
             raw_qty = row.get(qty_col)
             int_qty = as_integer(raw_qty)
             if not is_blank(raw_qty) and is_missing_scalar(int_qty):
-                rejection = rejection or ("C-03", "Invalid integer value in quantity")
+                violations.append(("C-03", "Invalid integer value in quantity"))
             elif not is_missing_scalar(int_qty) and int_qty < 0:
-                rejection = rejection or ("C-03", "Negative value in quantity")
+                violations.append(("C-03", "Negative value in quantity"))
 
         if sold_col:
             raw_sold = row.get(sold_col)
             dec_sold = as_decimal(raw_sold)
             if not is_blank(raw_sold) and is_missing_scalar(dec_sold):
-                rejection = rejection or ("C-03", "Invalid decimal value in unit_sold")
+                violations.append(("C-03", "Invalid decimal value in unit_sold"))
             elif not is_missing_scalar(dec_sold) and dec_sold < 0:
-                rejection = rejection or ("C-03", "Negative value in unit_sold")
+                violations.append(("C-03", "Negative value in unit_sold"))
 
         if date_col:
             raw_date = row.get(date_col)
             parsed_dt = parse_date(raw_date)
             if not is_blank(raw_date) and is_missing_scalar(parsed_dt):
-                rejection = rejection or ("C-06", "Invalid sales_date")
+                violations.append(("C-06", "Invalid sales_date"))
 
-        if rejection:
+        if violations:
             rejected += 1
-            add_quarantine(quarantine, batch_id, "sales", source_row, row.to_dict(), *rejection)
+            for r_id, reason in violations:
+                rule_violations.append({"source_dataset": "sales", "rule_id": r_id, "quarantine_reason": reason})
+            combined_rules = ", ".join(dict.fromkeys(r for r, _ in violations))
+            combined_reasons = "; ".join(reason for _, reason in violations)
+            add_quarantine(quarantine, batch_id, "sales", source_row, row.to_dict(), combined_rules, combined_reasons)
         else:
             valid_indices.append(idx)
 
@@ -466,6 +480,7 @@ def validate_and_quarantine_paint_analysis(
     df: pd.DataFrame,
     batch_id: str,
     quarantine: list[dict[str, Any]],
+    rule_violations: list[dict[str, str]],
 ) -> tuple[pd.DataFrame, int]:
     """Validate extracted paint analysis rows and quarantine invalid records."""
     if df.empty:
@@ -482,30 +497,34 @@ def validate_and_quarantine_paint_analysis(
 
     for pos, (idx, row) in enumerate(df.iterrows()):
         source_row = pos + 2
-        rejection: tuple[str, str] | None = None
+        violations: list[tuple[str, str]] = []
 
         if id_col and not is_blank(row.get(id_col)):
             ident = str(row.get(id_col)).strip()
             if ident in seen_ids:
-                rejection = ("C-04", "Duplicate paint analysis id")
+                violations.append(("C-04", "Duplicate paint analysis id"))
             else:
                 seen_ids.add(ident)
 
         if rgb_col and not is_blank(row.get(rgb_col)) and not validate_rgb(row.get(rgb_col)):
-            rejection = rejection or ("C-07", "Malformed RGB value or channel outside 0-255")
+            violations.append(("C-07", "Malformed RGB value or channel outside 0-255"))
 
         if comp_col and not is_blank(row.get(comp_col)) and not validate_json_like(row.get(comp_col)):
-            rejection = rejection or ("C-08", "Malformed JSON in paint_components")
+            violations.append(("C-08", "Malformed JSON in paint_components"))
 
         if date_col:
             raw_date = row.get(date_col)
             parsed_dt = parse_date(raw_date)
             if not is_blank(raw_date) and is_missing_scalar(parsed_dt):
-                rejection = rejection or ("C-06", "Invalid analysis_date")
+                violations.append(("C-06", "Invalid analysis_date"))
 
-        if rejection:
+        if violations:
             rejected += 1
-            add_quarantine(quarantine, batch_id, "paint_analysis", source_row, row.to_dict(), *rejection)
+            for r_id, reason in violations:
+                rule_violations.append({"source_dataset": "paint_analysis", "rule_id": r_id, "quarantine_reason": reason})
+            combined_rules = ", ".join(dict.fromkeys(r for r, _ in violations))
+            combined_reasons = "; ".join(reason for _, reason in violations)
+            add_quarantine(quarantine, batch_id, "paint_analysis", source_row, row.to_dict(), combined_rules, combined_reasons)
         else:
             valid_indices.append(idx)
 
@@ -634,6 +653,7 @@ def run_extraction(
     start_ts = utc_timestamp()
 
     quarantine: list[dict[str, Any]] = []
+    rule_violations: list[dict[str, str]] = []
     source_errors: list[str] = []
 
     _emit("=" * 70)
@@ -642,25 +662,27 @@ def run_extraction(
     _emit(f"  Batch ID: {batch_id}")
     _emit("=" * 70)
 
-    # --- 1. Extract & validate products.csv ---
+    # --- 1. Extract & validate products CSV ---
     t0 = time.time()
     s_ts = get_timestamp()
-    products_raw, prod_ok, prod_err = extract_csv("products.csv")
+    products_raw, prod_ok, prod_err = extract_csv(PRODUCTS_CSV_FILE)
     if prod_ok:
-        products_valid, prod_rej = validate_and_quarantine_products(products_raw, batch_id, quarantine)
+        products_valid, prod_rej = validate_and_quarantine_products(
+            products_raw, batch_id, quarantine, rule_violations
+        )
         prod_status, prod_val, prod_err = evaluate_dataset_status(
-            "products.csv", len(products_raw), len(products_valid), prod_rej
+            PRODUCTS_CSV_FILE, len(products_raw), len(products_valid), prod_rej
         )
         if prod_status == "FAILED":
             source_errors.append(prod_err)
     else:
         products_valid, prod_rej = pd.DataFrame(), 0
         prod_status, prod_val = "FAILED", "FAIL"
-        source_errors.append(f"products.csv: {prod_err}")
+        source_errors.append(f"{PRODUCTS_CSV_FILE}: {prod_err}")
 
     log_extraction_report({
         "pipeline_run_id": generate_run_id("RUN"),
-        "source_name": "products.csv",
+        "source_name": PRODUCTS_CSV_FILE,
         "start_timestamp": s_ts,
         "end_timestamp": get_timestamp(),
         "status": prod_status,
@@ -673,28 +695,30 @@ def run_extraction(
         "duration": f"{time.time() - t0:.3f}s",
     })
 
-    # --- 2. Extract & validate sales (1).csv ---
+    # --- 2. Extract & validate sales CSV ---
     t0 = time.time()
     s_ts = get_timestamp()
-    sales_raw, sales_ok, sales_err = extract_csv("sales (1).csv")
+    sales_raw, sales_ok, sales_err = extract_csv(SALES_CSV_FILE)
     if sales_ok:
-        sales_valid, sales_rej = validate_and_quarantine_sales(sales_raw, products_valid, batch_id, quarantine)
+        sales_valid, sales_rej = validate_and_quarantine_sales(
+            sales_raw, products_valid, batch_id, quarantine, rule_violations
+        )
         sales_status, sales_val, sales_err = evaluate_dataset_status(
-            "sales (1).csv", len(sales_raw), len(sales_valid), sales_rej
+            SALES_CSV_FILE, len(sales_raw), len(sales_valid), sales_rej
         )
         if sales_status == "FAILED":
             source_errors.append(sales_err)
     else:
         sales_valid, sales_rej = pd.DataFrame(), 0
         sales_status, sales_val = "FAILED", "FAIL"
-        source_errors.append(f"sales (1).csv: {sales_err}")
+        source_errors.append(f"{SALES_CSV_FILE}: {sales_err}")
 
     log_extraction_report({
         "pipeline_run_id": generate_run_id("RUN"),
-        "source_name": "sales (1).csv",
+        "source_name": SALES_CSV_FILE,
         "start_timestamp": s_ts,
         "end_timestamp": get_timestamp(),
-        "status": sales_status,
+        "status": sales_status, 
         "records_read": len(sales_raw),
         "records_extracted": len(sales_valid),
         "records_rejected": sales_rej,
@@ -709,7 +733,9 @@ def run_extraction(
     s_ts = get_timestamp()
     paint_raw, paint_ok, paint_range, paint_err = extract_specific_columns(analysis_table, columns)
     if paint_ok:
-        paint_valid, paint_rej = validate_and_quarantine_paint_analysis(paint_raw, batch_id, quarantine)
+        paint_valid, paint_rej = validate_and_quarantine_paint_analysis(
+            paint_raw, batch_id, quarantine, rule_violations
+        )
         paint_status, paint_val, paint_err = evaluate_dataset_status(
             analysis_table, len(paint_raw), len(paint_valid), paint_rej
         )
@@ -760,7 +786,13 @@ def run_extraction(
     if overall_status in {"SUCCESS", "SUCCESS_WITH_QUARANTINE"}:
         products_valid.to_csv(EXTRACTED_FILES["products"], index=False, encoding="utf-8-sig")
         sales_valid.to_csv(EXTRACTED_FILES["sales"], index=False, encoding="utf-8-sig")
-        paint_valid.to_csv(EXTRACTED_FILES["paint_analysis"], index=False, encoding="utf-8-sig")
+
+        paint_to_save = paint_valid.copy()
+        for col in paint_to_save.columns:
+            paint_to_save[col] = paint_to_save[col].apply(
+                lambda v: json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else v
+            )
+        paint_to_save.to_csv(EXTRACTED_FILES["paint_analysis"], index=False, encoding="utf-8-sig")
 
     duration_sec = round(time.perf_counter() - start_clock, 3)
     metadata = {
@@ -789,10 +821,10 @@ def run_extraction(
     _emit(f"  Records         : read={total_read}, extracted={total_valid}, quarantined={total_rejected}")
     _emit(f"  Quarantine file : {QUARANTINE_FILE} ({total_rejected} records)")
 
-    if quarantine:
+    if rule_violations:
+        rv_df = pd.DataFrame(rule_violations)
         q_summary = (
-            pd.DataFrame(quarantine)
-            .groupby(["source_dataset", "rule_id", "quarantine_reason"], dropna=False)
+            rv_df.groupby(["source_dataset", "rule_id", "quarantine_reason"], dropna=False)
             .size()
             .reset_index(name="count")
         )
@@ -801,6 +833,9 @@ def run_extraction(
                 f"  Rejection breakdown | dataset={item['source_dataset']} | "
                 f"rule={item['rule_id']} | count={int(item['count'])} | reason={item['quarantine_reason']}"
             )
+        rule_totals = rv_df.groupby("rule_id").size().to_dict()
+        rule_totals_str = ", ".join(f"{rule}={count}" for rule, count in sorted(rule_totals.items()))
+        _emit(f"  Violated Rules Count: {rule_totals_str}")
     else:
         _emit("  Rejection breakdown: no records quarantined")
 

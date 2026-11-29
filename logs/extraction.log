@@ -2945,3 +2945,751 @@ C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\transformation.py:393: U
   Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
   Duration        : 1.33s
 ======================================================================
+======================================================================
+[2026-11-29 11:58:58] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-DE4613
+  Batch ID: BATCH-20261129-3CCC92
+======================================================================
+
+======================================================================
+[2026-11-29 11:58:58] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-3E5029
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 11:58:58
+  Extraction End Timestamp   : 2026-11-29 11:58:58
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 53/53 records quarantined)
+  Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+  Extraction Duration        : 0.023s
+======================================================================
+
+
+======================================================================
+[2026-11-29 11:58:58] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-6BA2FC
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 11:58:58
+  Extraction End Timestamp   : 2026-11-29 11:58:58
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.021s
+======================================================================
+
+
+======================================================================
+[2026-11-29 11:59:00] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-D569CD
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 11:58:58
+  Extraction End Timestamp   : 2026-11-29 11:59:00
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.468s
+======================================================================
+
+======================================================================
+[2026-11-29 11:59:00] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-DE4613
+  Batch ID        : BATCH-20261129-3CCC92
+  Records         : read=132, extracted=25, quarantined=107
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=54 | reason=Missing or unspecified brand
+  Rejection Rate  : 81.061%
+  Extraction Status: FAILED
+  Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+  Duration        : 2.52s
+======================================================================
+======================================================================
+[2026-11-29 11:59:42] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-614072
+  Batch ID: BATCH-20261129-12CEAF
+======================================================================
+
+======================================================================
+[2026-11-29 11:59:42] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-E3916D
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-11-29 11:59:42
+  Extraction End Timestamp   : 2026-11-29 11:59:42
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.076s
+======================================================================
+
+
+======================================================================
+[2026-11-29 11:59:42] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-E93FE4
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-11-29 11:59:42
+  Extraction End Timestamp   : 2026-11-29 11:59:42
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.163s
+======================================================================
+
+
+======================================================================
+[2026-11-29 11:59:44] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-1BCADF
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 11:59:42
+  Extraction End Timestamp   : 2026-11-29 11:59:44
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.515s
+======================================================================
+
+======================================================================
+[2026-11-29 11:59:44] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-614072
+  Batch ID        : BATCH-20261129-12CEAF
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 1.79s
+======================================================================
+======================================================================
+[2026-11-29 12:03:42] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-E05A7A
+  Batch ID: BATCH-20261129-141CDB
+======================================================================
+
+======================================================================
+[2026-11-29 12:03:42] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-39D672
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-11-29 12:03:42
+  Extraction End Timestamp   : 2026-11-29 12:03:42
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.054s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:03:42] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-808421
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-11-29 12:03:42
+  Extraction End Timestamp   : 2026-11-29 12:03:42
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.110s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:03:43] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-60BC9C
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 12:03:42
+  Extraction End Timestamp   : 2026-11-29 12:03:43
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.437s
+======================================================================
+
+======================================================================
+[2026-11-29 12:03:43] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-E05A7A
+  Batch ID        : BATCH-20261129-141CDB
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 1.62s
+======================================================================
+======================================================================
+[2026-11-29 12:05:25] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-B01B67
+  Batch ID: BATCH-20261129-263847
+======================================================================
+
+======================================================================
+[2026-11-29 12:05:25] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-C530B9
+  Table or File Name         : product.csv
+  Extraction Start Timestamp : 2026-11-29 12:05:25
+  Extraction End Timestamp   : 2026-11-29 12:05:25
+  Extraction Status          : FAILED
+  Number of Records Read     : 0
+  Number of Records Extracted: 0
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL
+  Error Message or Error Code: File not found at C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\product.csv
+  Extraction Duration        : 0.001s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:05:25] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-40F0FA
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 12:05:25
+  Extraction End Timestamp   : 2026-11-29 12:05:25
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.047s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:05:26] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-EA3E26
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 12:05:25
+  Extraction End Timestamp   : 2026-11-29 12:05:26
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.174s
+======================================================================
+
+======================================================================
+[2026-11-29 12:05:26] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-B01B67
+  Batch ID        : BATCH-20261129-263847
+  Records         : read=79, extracted=25, quarantined=54
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (54 records)
+  Rejection breakdown | dataset=sales | rule=C-02 | count=54 | reason=Missing or unspecified brand
+  Rejection Rate  : 68.354%
+  Extraction Status: FAILED
+  Issue           : product.csv: File not found at C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\product.csv | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 68.35% exceeds maximum allowed 1.00%
+  Duration        : 1.24s
+======================================================================
+======================================================================
+[2026-11-29 12:08:19] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-3F8C02
+  Batch ID: BATCH-20261129-7229A5
+======================================================================
+
+======================================================================
+[2026-11-29 12:08:19] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-C8B256
+  Table or File Name         : product.csv
+  Extraction Start Timestamp : 2026-11-29 12:08:19
+  Extraction End Timestamp   : 2026-11-29 12:08:19
+  Extraction Status          : FAILED
+  Number of Records Read     : 0
+  Number of Records Extracted: 0
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL
+  Error Message or Error Code: File not found at C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\product.csv
+  Extraction Duration        : 0.001s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:08:19] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-5D527A
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 12:08:19
+  Extraction End Timestamp   : 2026-11-29 12:08:19
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.025s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:08:20] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-D903B6
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 12:08:19
+  Extraction End Timestamp   : 2026-11-29 12:08:20
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.480s
+======================================================================
+
+======================================================================
+[2026-11-29 12:08:20] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-3F8C02
+  Batch ID        : BATCH-20261129-7229A5
+  Records         : read=79, extracted=25, quarantined=54
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (54 records)
+  Rejection breakdown | dataset=sales | rule=C-02 | count=54 | reason=Missing or unspecified brand
+  Rejection Rate  : 68.354%
+  Extraction Status: FAILED
+  Issue           : product.csv: File not found at C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\product.csv | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 68.35% exceeds maximum allowed 1.00%
+  Duration        : 1.52s
+======================================================================
+======================================================================
+[2026-11-29 12:13:22] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-0E62BD
+  Batch ID: BATCH-20261129-61D29C
+======================================================================
+
+======================================================================
+[2026-11-29 12:13:22] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-F172BC
+  Table or File Name         : product.csv
+  Extraction Start Timestamp : 2026-11-29 12:13:22
+  Extraction End Timestamp   : 2026-11-29 12:13:22
+  Extraction Status          : FAILED
+  Number of Records Read     : 0
+  Number of Records Extracted: 0
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL
+  Error Message or Error Code: File not found at C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\product.csv
+  Extraction Duration        : 0.001s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:13:22] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-2F9FEA
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 12:13:22
+  Extraction End Timestamp   : 2026-11-29 12:13:22
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.022s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:13:24] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-512F72
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 12:13:22
+  Extraction End Timestamp   : 2026-11-29 12:13:24
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.979s
+======================================================================
+
+======================================================================
+[2026-11-29 12:13:24] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-0E62BD
+  Batch ID        : BATCH-20261129-61D29C
+  Records         : read=79, extracted=25, quarantined=54
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (54 records)
+  Rejection breakdown | dataset=sales | rule=C-02 | count=54 | reason=Missing or unspecified brand
+  Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid decimal value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid integer value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-05 | count=38 | reason=Sales product does not match a Product record
+  Rejection breakdown | dataset=sales | rule=C-05 | count=9 | reason=Unknown or placeholder product in sales
+  Rejection breakdown | dataset=sales | rule=C-06 | count=8 | reason=Invalid sales_date
+  Violated Rules Count: C-02=61, C-03=30, C-05=47, C-06=8
+  Rejection Rate  : 68.354%
+  Extraction Status: FAILED
+  Issue           : product.csv: File not found at C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\product.csv | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 68.35% exceeds maximum allowed 1.00%
+  Duration        : 2.01s
+======================================================================
+======================================================================
+[2026-11-29 12:15:01] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-6A1551
+  Batch ID: BATCH-20261129-B94C67
+======================================================================
+
+======================================================================
+[2026-11-29 12:15:01] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-4326D1
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 12:15:01
+  Extraction End Timestamp   : 2026-11-29 12:15:01
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 53/53 records quarantined)
+  Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+  Extraction Duration        : 0.014s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:15:01] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-DDA8DE
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 12:15:01
+  Extraction End Timestamp   : 2026-11-29 12:15:01
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.023s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:15:03] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-CF0E28
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 12:15:01
+  Extraction End Timestamp   : 2026-11-29 12:15:03
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.410s
+======================================================================
+
+======================================================================
+[2026-11-29 12:15:03] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-6A1551
+  Batch ID        : BATCH-20261129-B94C67
+  Records         : read=132, extracted=25, quarantined=107
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=54 | reason=Missing or unspecified brand
+  Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid decimal value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid integer value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-05 | count=38 | reason=Sales product does not match a Product record
+  Rejection breakdown | dataset=sales | rule=C-05 | count=9 | reason=Unknown or placeholder product in sales
+  Rejection breakdown | dataset=sales | rule=C-06 | count=8 | reason=Invalid sales_date
+  Violated Rules Count: C-02=72, C-03=72, C-05=47, C-06=8
+  Rejection Rate  : 81.061%
+  Extraction Status: FAILED
+  Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+  Duration        : 1.46s
+======================================================================
+======================================================================
+[2026-11-29 12:20:18] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-0CC9F9
+  Batch ID: BATCH-20261129-26AB43
+======================================================================
+
+======================================================================
+[2026-11-29 12:20:18] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-920CA6
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 12:20:18
+  Extraction End Timestamp   : 2026-11-29 12:20:18
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 53/53 records quarantined)
+  Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+  Extraction Duration        : 0.026s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:20:18] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-789D3F
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 12:20:18
+  Extraction End Timestamp   : 2026-11-29 12:20:18
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.039s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:20:21] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-931F79
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 12:20:18
+  Extraction End Timestamp   : 2026-11-29 12:20:21
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 3.339s
+======================================================================
+
+======================================================================
+[2026-11-29 12:20:21] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-0CC9F9
+  Batch ID        : BATCH-20261129-26AB43
+  Records         : read=132, extracted=25, quarantined=107
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=54 | reason=Missing or unspecified brand
+  Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid decimal value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid integer value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-05 | count=38 | reason=Sales product does not match a Product record
+  Rejection breakdown | dataset=sales | rule=C-05 | count=9 | reason=Unknown or placeholder product in sales
+  Rejection breakdown | dataset=sales | rule=C-06 | count=8 | reason=Invalid sales_date
+  Violated Rules Count: C-02=72, C-03=72, C-05=47, C-06=8
+  Rejection Rate  : 81.061%
+  Extraction Status: FAILED
+  Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+  Duration        : 3.43s
+======================================================================
+======================================================================
+[2026-11-29 12:22:04] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-ACA22F
+  Batch ID: BATCH-20261129-24715B
+======================================================================
+
+======================================================================
+[2026-11-29 12:22:04] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-85AC14
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-11-29 12:22:04
+  Extraction End Timestamp   : 2026-11-29 12:22:04
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.065s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:22:05] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-C63445
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-11-29 12:22:04
+  Extraction End Timestamp   : 2026-11-29 12:22:05
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.166s
+======================================================================
+
+
+======================================================================
+[2026-11-29 12:22:06] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-0BCDEE
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 12:22:05
+  Extraction End Timestamp   : 2026-11-29 12:22:06
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.357s
+======================================================================
+
+======================================================================
+[2026-11-29 12:22:06] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-ACA22F
+  Batch ID        : BATCH-20261129-24715B
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 1.62s
+======================================================================
+======================================================================
+[2026-11-29 19:54:56] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-F05069
+  Batch ID: BATCH-20261129-0B565C
+======================================================================
+
+======================================================================
+[2026-11-29 19:54:56] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-04E264
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-11-29 19:54:56
+  Extraction End Timestamp   : 2026-11-29 19:54:56
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.084s
+======================================================================
+
+
+======================================================================
+[2026-11-29 19:54:57] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-199C04
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-11-29 19:54:56
+  Extraction End Timestamp   : 2026-11-29 19:54:57
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.132s
+======================================================================
+
+
+======================================================================
+[2026-11-29 19:54:59] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-74BCAD
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 19:54:57
+  Extraction End Timestamp   : 2026-11-29 19:54:59
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.366s
+======================================================================
+
+======================================================================
+[2026-11-29 19:54:59] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-F05069
+  Batch ID        : BATCH-20261129-0B565C
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 2.61s
+======================================================================
