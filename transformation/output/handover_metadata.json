@@ -1,0 +1,78 @@
+{
+  "run_id": "TR-20261129-0602CB",
+  "parent_run_id": "NOT_RETURNED_BY_EXTRACTOR",
+  "batch_id": "BATCH-20261129-40AF7D",
+  "batch_window": "Full available source data",
+  "table_name": [
+    "products",
+    "sales",
+    "paint_analysis"
+  ],
+  "start_timestamp": "2026-11-29T01:57:09+00:00",
+  "end_timestamp": "2026-11-29T01:57:10+00:00",
+  "status": "MANUAL_REVIEW",
+  "records_read": 132,
+  "records_output": 34,
+  "records_rejected": 98,
+  "records_modified": 25,
+  "dataset_metrics": {
+    "products": {
+      "records_read": 53,
+      "records_output": 0,
+      "records_rejected": 53,
+      "records_modified": 0
+    },
+    "sales": {
+      "records_read": 54,
+      "records_output": 9,
+      "records_rejected": 45,
+      "records_modified": 0
+    },
+    "paint_analysis": {
+      "records_read": 25,
+      "records_output": 25,
+      "records_rejected": 0,
+      "records_modified": 25
+    }
+  },
+  "rules_applied": {
+    "products": [
+      "C-01",
+      "C-02",
+      "C-03"
+    ],
+    "sales": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-05",
+      "C-06"
+    ],
+    "paint_analysis": [
+      "C-01",
+      "C-04",
+      "C-06",
+      "C-07",
+      "C-08"
+    ]
+  },
+  "validation_results": {
+    "products.schema": "PASS",
+    "products.record_reconciliation": "PASS",
+    "sales.schema": "PASS",
+    "sales.record_reconciliation": "PASS",
+    "paint_analysis.schema": "PASS",
+    "paint_analysis.record_reconciliation": "PASS",
+    "products.generated_ids": "PASS",
+    "sales.generated_ids": "PASS",
+    "rejection_rate": "WARNING"
+  },
+  "error_message": "N/A",
+  "error_code": "N/A",
+  "duration_seconds": 1.209,
+  "code_version": "1.4.0",
+  "rules_version": "1.4.0",
+  "log_retention_days": 30,
+  "transformation_log": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\logs\\transformation.log",
+  "quarantine_file": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\transformation\\output\\quarantine.csv"
+}

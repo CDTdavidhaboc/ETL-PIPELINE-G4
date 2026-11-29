@@ -1,0 +1,2947 @@
+﻿=== ARCHIVED CSV EXTRACTION LOG ===
+============================================================
+[2026-10-11 09:36:35] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+[2026-10-11 09:36:35] --- Extracting CSV: All Products - Cleaned.csv ---
+[2026-10-11 09:36:35] ✅ Complete. Rows: 579 | Columns: ['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand'] | Elapsed: 0.014s
+[2026-10-11 09:36:35] --- Extracting CSV: GPC_Sales - make equal.csv ---
+[2026-10-11 09:36:35] ✅ Complete. Rows: 796 | Columns: ['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season'] | Elapsed: 0.005s
+============================================================
+[2026-10-11 09:36:35] 🏁 BATCH COMPLETE. Total time: 0.021s
+============================================================
+============================================================
+[2026-10-11 09:55:04] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-11 09:55:04] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261011-B2A973
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-11 09:55:04
+  Extraction End Timestamp  : ends at: 2026-10-11 09:55:04
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.012s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-11 09:55:04] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261011-607DD8
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-11 09:55:04
+  Extraction End Timestamp  : ends at: 2026-10-11 09:55:04
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+============================================================
+[2026-10-11 09:55:04] 🏁 BATCH COMPLETE. Total time: 0.019s
+============================================================
+
+============================================================
+[2026-10-11 09:56:26] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-11 09:56:26] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261011-C6617C
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-11 09:56:26
+  Extraction End Timestamp  : ends at: 2026-10-11 09:56:26
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-11 09:56:26] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261011-4B75D6
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-11 09:56:26
+  Extraction End Timestamp  : ends at: 2026-10-11 09:56:26
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.002s
+======================================================================
+
+============================================================
+[2026-10-18 09:54:51] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 09:54:51] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-A341C1
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 09:54:51
+  Extraction End Timestamp  : ends at: 2026-10-18 09:54:51
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.014s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 09:54:51] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-4601AA
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 09:54:51
+  Extraction End Timestamp  : ends at: 2026-10-18 09:54:51
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 09:55:01] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-1A8134
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-18 09:54:51
+  Extraction End Timestamp  : ends at: 2026-10-18 09:55:01
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected: 0
+  Extraction Window         : 2026-09-03 to 2026-09-13
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 9.225s
+======================================================================
+
+
+============================================================
+[2026-10-18 09:59:19] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 09:59:19] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-F46EC6
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 09:59:19
+  Extraction End Timestamp  : ends at: 2026-10-18 09:59:19
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.010s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 09:59:19] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-1C0D95
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 09:59:19
+  Extraction End Timestamp  : ends at: 2026-10-18 09:59:19
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.008s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 09:59:21] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-30FF23
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-18 09:59:19
+  Extraction End Timestamp  : ends at: 2026-10-18 09:59:21
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected: 0
+  Extraction Window         : 2026-09-03 to 2026-09-13
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 2.062s
+======================================================================
+
+
+============================================================
+[2026-10-18 10:01:46] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:01:46] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-C0ED1A
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:01:46
+  Extraction End Timestamp  : ends at: 2026-10-18 10:01:46
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.009s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:01:46] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-ACFB81
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:01:46
+  Extraction End Timestamp  : ends at: 2026-10-18 10:01:46
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:01:48] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-613D63
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-18 10:01:46
+  Extraction End Timestamp  : ends at: 2026-10-18 10:01:48
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected: 0
+  Extraction Window         : 2026-09-03 to 2026-09-13
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 1.681s
+======================================================================
+
+
+============================================================
+[2026-10-18 10:08:07] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:08:07] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-9B25F6
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:08:07
+  Extraction End Timestamp  : ends at: 2026-10-18 10:08:07
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.008s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:08:07] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-52ED6A
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:08:07
+  Extraction End Timestamp  : ends at: 2026-10-18 10:08:07
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:08:10] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-690C22
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:08:07
+  Extraction End Timestamp   : 2026-10-18 10:08:10
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.358s
+======================================================================
+
+============================================================
+[2026-10-18 10:14:29] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:14:29] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-879304
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:14:29
+  Extraction End Timestamp  : ends at: 2026-10-18 10:14:29
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:14:29] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-64411F
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:14:29
+  Extraction End Timestamp  : ends at: 2026-10-18 10:14:29
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:14:31] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-AE97A8
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:14:29
+  Extraction End Timestamp   : 2026-10-18 10:14:31
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.756s
+======================================================================
+
+============================================================
+[2026-10-18 10:15:06] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:15:06] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-01C9F1
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:15:06
+  Extraction End Timestamp  : ends at: 2026-10-18 10:15:06
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.007s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:15:06] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-9E6CAA
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:15:06
+  Extraction End Timestamp  : ends at: 2026-10-18 10:15:06
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:15:07] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-A7D5CA
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:15:06
+  Extraction End Timestamp   : 2026-10-18 10:15:07
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.249s
+======================================================================
+
+============================================================
+[2026-10-18 10:18:43] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:18:43] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-9AD464
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:18:43
+  Extraction End Timestamp  : ends at: 2026-10-18 10:18:43
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:18:43] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-98FDE3
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:18:43
+  Extraction End Timestamp  : ends at: 2026-10-18 10:18:43
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:18:45] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-460B14
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:18:43
+  Extraction End Timestamp   : 2026-10-18 10:18:45
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.340s
+======================================================================
+
+============================================================
+[2026-10-18 10:39:02] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:39:02] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-411AEB
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:39:02
+  Extraction End Timestamp  : ends at: 2026-10-18 10:39:02
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.012s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:39:02] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-5AC46F
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:39:02
+  Extraction End Timestamp  : ends at: 2026-10-18 10:39:02
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.007s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:39:04] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-CE2CD8
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:39:02
+  Extraction End Timestamp   : 2026-10-18 10:39:04
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.213s
+======================================================================
+
+============================================================
+[2026-10-18 10:44:28] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:44:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-E1DFF8
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:44:28
+  Extraction End Timestamp  : ends at: 2026-10-18 10:44:28
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:44:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-338418
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:44:28
+  Extraction End Timestamp  : ends at: 2026-10-18 10:44:28
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:44:30] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-1A0C6E
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:44:28
+  Extraction End Timestamp   : 2026-10-18 10:44:30
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.004s
+======================================================================
+
+C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\transformation.py:376: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  parsed = pd.to_datetime(value, errors="raise")
+============================================================
+[2026-10-18 10:54:11] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:54:11] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-E9D563
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:54:11
+  Extraction End Timestamp  : ends at: 2026-10-18 10:54:11
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:54:11] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-4155D1
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:54:11
+  Extraction End Timestamp  : ends at: 2026-10-18 10:54:11
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.003s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:54:12] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-51C6AE
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:54:11
+  Extraction End Timestamp   : 2026-10-18 10:54:12
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.537s
+======================================================================
+
+C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\transformation.py:393: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  parsed = pd.to_datetime(value, errors="raise")
+============================================================
+[2026-10-18 10:59:04] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:59:04] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-EF5738
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:59:04
+  Extraction End Timestamp  : ends at: 2026-10-18 10:59:04
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:59:04] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-A2DA4C
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:59:04
+  Extraction End Timestamp  : ends at: 2026-10-18 10:59:04
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:59:06] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-0A0730
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:59:04
+  Extraction End Timestamp   : 2026-10-18 10:59:06
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.551s
+======================================================================
+
+C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\transformation.py:393: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  parsed = pd.to_datetime(value, errors="raise")
+============================================================
+[2026-10-18 11:02:18] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 11:02:18] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-C65878
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:02:18
+  Extraction End Timestamp  : ends at: 2026-10-18 11:02:18
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 11:02:18] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-A8FD6F
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:02:18
+  Extraction End Timestamp  : ends at: 2026-10-18 11:02:18
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 11:02:19] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-2E3F7D
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 11:02:18
+  Extraction End Timestamp   : 2026-10-18 11:02:19
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.332s
+======================================================================
+
+============================================================
+[2026-10-18 11:08:59] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 11:08:59] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-89A129
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:08:59
+  Extraction End Timestamp  : ends at: 2026-10-18 11:08:59
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 11:08:59] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-421CBB
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:08:59
+  Extraction End Timestamp  : ends at: 2026-10-18 11:08:59
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 11:09:02] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-10EAD2
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 11:08:59
+  Extraction End Timestamp   : 2026-10-18 11:09:02
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.317s
+======================================================================
+
+============================================================
+[2026-10-18 11:55:28] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 11:55:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-065D99
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:55:28
+  Extraction End Timestamp  : ends at: 2026-10-18 11:55:28
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 11:55:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-717179
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:55:28
+  Extraction End Timestamp  : ends at: 2026-10-18 11:55:28
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.003s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 11:55:30] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-625CCB
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 11:55:28
+  Extraction End Timestamp   : 2026-10-18 11:55:30
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.508s
+======================================================================
+
+============================================================
+[2026-11-29 09:32:08] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-11-29 09:32:08] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-016D5C
+  Table or File Name        : products.csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:32:08
+  Extraction End Timestamp  : ends at: 2026-11-29 09:32:08
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 3
+  Number of Records Extracted: 3
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.003s
+======================================================================
+
+
+
+
+======================================================================
+[2026-11-29 09:32:08] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-4BBC59
+  Table or File Name        : sales (1).csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:32:08
+  Extraction End Timestamp  : ends at: 2026-11-29 09:32:08
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 4
+  Number of Records Extracted: 4
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.002s
+======================================================================
+
+
+
+======================================================================
+[2026-11-29 09:32:10] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-28ECAF
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:32:08
+  Extraction End Timestamp   : 2026-11-29 09:32:10
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.728s
+======================================================================
+
+============================================================
+[2026-11-29 09:34:06] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-11-29 09:34:06] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-5CA2A7
+  Table or File Name        : products.csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:34:06
+  Extraction End Timestamp  : ends at: 2026-11-29 09:34:06
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 3
+  Number of Records Extracted: 3
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.002s
+======================================================================
+
+
+
+
+======================================================================
+[2026-11-29 09:34:06] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-25CBE7
+  Table or File Name        : sales (1).csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:34:06
+  Extraction End Timestamp  : ends at: 2026-11-29 09:34:06
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 4
+  Number of Records Extracted: 4
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.001s
+======================================================================
+
+
+
+======================================================================
+[2026-11-29 09:34:07] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-FD3127
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:34:06
+  Extraction End Timestamp   : 2026-11-29 09:34:07
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.346s
+======================================================================
+
+============================================================
+[2026-11-29 09:36:16] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-11-29 09:36:16] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-DA4117
+  Table or File Name        : products.csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:36:16
+  Extraction End Timestamp  : ends at: 2026-11-29 09:36:16
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 3
+  Number of Records Extracted: 3
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+
+======================================================================
+[2026-11-29 09:36:16] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-F3329A
+  Table or File Name        : sales (1).csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:36:16
+  Extraction End Timestamp  : ends at: 2026-11-29 09:36:16
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 4
+  Number of Records Extracted: 4
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.003s
+======================================================================
+
+
+
+======================================================================
+[2026-11-29 09:36:21] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-744E61
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:36:16
+  Extraction End Timestamp   : 2026-11-29 09:36:21
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 4.369s
+======================================================================
+
+
+=== ARCHIVED ANALYSIS EXTRACTION LOG ===
+============================================================
+--- Extracting columns ['color_hex', 'rgb', 'paint_components', 'analysis_date'] from table: paint_analysis_history ---
+--- Extraction Complete. Rows: 0 ---
+No data returned. Check your column names or RLS policies.
+============================================================
+
+============================================================
+--- Extracting columns ['color_hex', 'rgb', 'paint_components', 'analysis_date'] from table: paint_analysis_history ---
+--- Extraction Complete. Rows: 7 ---
+Data Preview:
+  color_hex                             rgb                                   paint_components                  analysis_date
+0   #5CB85C    {'b': 92, 'g': 184, 'r': 92}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-14...  2026-09-03T06:08:41.382+00:00
+1   #60B86F   {'b': 111, 'g': 184, 'r': 96}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-14...  2026-09-03T06:10:06.183+00:00
+2   #A9DADB  {'b': 219, 'g': 218, 'r': 169}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-70...  2026-09-06T14:19:46.693+00:00
+3   #000000        {'b': 0, 'g': 0, 'r': 0}  [{'no': 1, 'brand': 'Davies', 'product': 'Acry...  2026-09-07T06:56:44.354+00:00
+4   #1F1F1F     {'b': 31, 'g': 31, 'r': 31}  [{'no': 1, 'brand': 'Davies', 'product': 'Acry...  2026-09-07T14:26:26.151+00:00
+============================================================
+
+============================================================
+[2026-10-11 09:38:16] 🚀 STARTING SUPABASE EXTRACTION BATCH
+============================================================
+[2026-10-11 09:38:16] --- Extracting columns ['color_hex', 'rgb', 'paint_components', 'analysis_date'] from table: paint_analysis_history ---
+[2026-10-11 09:38:20] ✅ Complete. Rows: 7 | Columns: ['color_hex', 'rgb', 'paint_components', 'analysis_date'] | Elapsed: 3.281s
+[2026-10-11 09:38:20] Data Preview:
+  color_hex                             rgb                                   paint_components                  analysis_date
+0   #5CB85C    {'b': 92, 'g': 184, 'r': 92}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-14...  2026-09-03T06:08:41.382+00:00
+1   #60B86F   {'b': 111, 'g': 184, 'r': 96}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-14...  2026-09-03T06:10:06.183+00:00
+2   #A9DADB  {'b': 219, 'g': 218, 'r': 169}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-70...  2026-09-06T14:19:46.693+00:00
+3   #000000        {'b': 0, 'g': 0, 'r': 0}  [{'no': 1, 'brand': 'Davies', 'product': 'Acry...  2026-09-07T06:56:44.354+00:00
+4   #1F1F1F     {'b': 31, 'g': 31, 'r': 31}  [{'no': 1, 'brand': 'Davies', 'product': 'Acry...  2026-09-07T14:26:26.151+00:00
+============================================================
+[2026-10-11 09:38:20] 🏁 BATCH COMPLETE. Total time: 3.302s
+============================================================
+[2026-10-11 09:47:16] 🚀 STARTING SUPABASE EXTRACTION BATCH
+======================================================================
+[2026-10-11 09:47:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261011-3FC222
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-11 09:47:16
+  Extraction End Timestamp  : ends at: 2026-10-11 09:47:28
+  Extraction Status         : FAILED
+  Number of Records Read    : 0
+  Number of Records Extracted: 0
+  Number of Records Rejected: 0
+  Extraction Window         : N/A
+  Validation Results        : FAIL
+  Error Message or Error Code: [Errno 11001] getaddrinfo failed
+  Extraction Duration       : 12.462s
+======================================================================
+
+[2026-10-11 09:47:28] ⚠️  No data returned. Check column names or RLS policies.
+[2026-10-11 09:51:47] 🚀 STARTING SUPABASE EXTRACTION BATCH
+======================================================================
+[2026-10-11 09:51:48] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261011-FC3192
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-11 09:51:47
+  Extraction End Timestamp  : ends at: 2026-10-11 09:51:48
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected: 0
+  Extraction Window         : 2026-09-03 to 2026-09-13
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 1.384s
+======================================================================
+
+[2026-10-11 09:51:48] Preview of first 5 rows:
+  color_hex                             rgb                                   paint_components                  analysis_date
+0   #5CB85C    {'b': 92, 'g': 184, 'r': 92}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-14...  2026-09-03T06:08:41.382+00:00
+1   #60B86F   {'b': 111, 'g': 184, 'r': 96}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-14...  2026-09-03T06:10:06.183+00:00
+2   #A9DADB  {'b': 219, 'g': 218, 'r': 169}  [{'no': 1, 'brand': 'Boysen', 'product': 'B-70...  2026-09-06T14:19:46.693+00:00
+3   #000000        {'b': 0, 'g': 0, 'r': 0}  [{'no': 1, 'brand': 'Davies', 'product': 'Acry...  2026-09-07T06:56:44.354+00:00
+4   #1F1F1F     {'b': 31, 'g': 31, 'r': 31}  [{'no': 1, 'brand': 'Davies', 'product': 'Acry...  2026-09-07T14:26:26.151+00:00
+[2026-10-11 09:53:57] 🚀 STARTING SUPABASE EXTRACTION BATCH
+
+
+======================================================================
+[2026-10-11 09:53:59] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261011-9A32B2
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-11 09:53:57
+  Extraction End Timestamp  : ends at: 2026-10-11 09:53:59
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected: 0
+  Extraction Window         : 2026-09-03 to 2026-09-13
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 2.626s
+==================================================================================================================================
+[2026-10-18 09:54:51] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 09:54:51] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-A341C1
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 09:54:51
+  Extraction End Timestamp  : ends at: 2026-10-18 09:54:51
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.014s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 09:54:51] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-4601AA
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 09:54:51
+  Extraction End Timestamp  : ends at: 2026-10-18 09:54:51
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 09:55:01] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-1A8134
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-18 09:54:51
+  Extraction End Timestamp  : ends at: 2026-10-18 09:55:01
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected: 0
+  Extraction Window         : 2026-09-03 to 2026-09-13
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 9.225s
+======================================================================
+
+
+============================================================
+[2026-10-18 09:59:19] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 09:59:19] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-F46EC6
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 09:59:19
+  Extraction End Timestamp  : ends at: 2026-10-18 09:59:19
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.010s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 09:59:19] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-1C0D95
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 09:59:19
+  Extraction End Timestamp  : ends at: 2026-10-18 09:59:19
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.008s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 09:59:21] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-30FF23
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-18 09:59:19
+  Extraction End Timestamp  : ends at: 2026-10-18 09:59:21
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected: 0
+  Extraction Window         : 2026-09-03 to 2026-09-13
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 2.062s
+======================================================================
+
+
+============================================================
+[2026-10-18 10:01:46] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:01:46] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-C0ED1A
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:01:46
+  Extraction End Timestamp  : ends at: 2026-10-18 10:01:46
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.009s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:01:46] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-ACFB81
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:01:46
+  Extraction End Timestamp  : ends at: 2026-10-18 10:01:46
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:01:48] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-613D63
+  Table or File Name        : paint_analysis_history
+  Extraction Start Timestamp: starts at: 2026-10-18 10:01:46
+  Extraction End Timestamp  : ends at: 2026-10-18 10:01:48
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected: 0
+  Extraction Window         : 2026-09-03 to 2026-09-13
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 1.681s
+======================================================================
+
+
+============================================================
+[2026-10-18 10:08:07] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:08:07] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-9B25F6
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:08:07
+  Extraction End Timestamp  : ends at: 2026-10-18 10:08:07
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.008s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:08:07] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-52ED6A
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:08:07
+  Extraction End Timestamp  : ends at: 2026-10-18 10:08:07
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:08:10] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-690C22
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:08:07
+  Extraction End Timestamp   : 2026-10-18 10:08:10
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.358s
+======================================================================
+
+============================================================
+[2026-10-18 10:14:29] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:14:29] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-879304
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:14:29
+  Extraction End Timestamp  : ends at: 2026-10-18 10:14:29
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:14:29] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-64411F
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:14:29
+  Extraction End Timestamp  : ends at: 2026-10-18 10:14:29
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:14:31] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-AE97A8
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:14:29
+  Extraction End Timestamp   : 2026-10-18 10:14:31
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.756s
+======================================================================
+
+============================================================
+[2026-10-18 10:15:06] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:15:06] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-01C9F1
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:15:06
+  Extraction End Timestamp  : ends at: 2026-10-18 10:15:06
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.007s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:15:06] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-9E6CAA
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:15:06
+  Extraction End Timestamp  : ends at: 2026-10-18 10:15:06
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:15:07] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-A7D5CA
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:15:06
+  Extraction End Timestamp   : 2026-10-18 10:15:07
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.249s
+======================================================================
+
+============================================================
+[2026-10-18 10:18:43] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:18:43] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-9AD464
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:18:43
+  Extraction End Timestamp  : ends at: 2026-10-18 10:18:43
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:18:43] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-98FDE3
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:18:43
+  Extraction End Timestamp  : ends at: 2026-10-18 10:18:43
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:18:45] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-460B14
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:18:43
+  Extraction End Timestamp   : 2026-10-18 10:18:45
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.340s
+======================================================================
+
+============================================================
+[2026-10-18 10:39:02] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:39:02] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-411AEB
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:39:02
+  Extraction End Timestamp  : ends at: 2026-10-18 10:39:02
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.012s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:39:02] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-5AC46F
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:39:02
+  Extraction End Timestamp  : ends at: 2026-10-18 10:39:02
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.007s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:39:04] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-CE2CD8
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:39:02
+  Extraction End Timestamp   : 2026-10-18 10:39:04
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.213s
+======================================================================
+
+============================================================
+[2026-10-18 10:44:28] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:44:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-E1DFF8
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:44:28
+  Extraction End Timestamp  : ends at: 2026-10-18 10:44:28
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:44:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-338418
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:44:28
+  Extraction End Timestamp  : ends at: 2026-10-18 10:44:28
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:44:30] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-1A0C6E
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:44:28
+  Extraction End Timestamp   : 2026-10-18 10:44:30
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.004s
+======================================================================
+
+C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\transformation.py:376: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  parsed = pd.to_datetime(value, errors="raise")
+============================================================
+[2026-10-18 10:54:11] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:54:11] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-E9D563
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:54:11
+  Extraction End Timestamp  : ends at: 2026-10-18 10:54:11
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:54:11] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-4155D1
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:54:11
+  Extraction End Timestamp  : ends at: 2026-10-18 10:54:11
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.003s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:54:12] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-51C6AE
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:54:11
+  Extraction End Timestamp   : 2026-10-18 10:54:12
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.537s
+======================================================================
+
+C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\transformation.py:393: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  parsed = pd.to_datetime(value, errors="raise")
+============================================================
+[2026-10-18 10:59:04] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 10:59:04] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-EF5738
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:59:04
+  Extraction End Timestamp  : ends at: 2026-10-18 10:59:04
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 10:59:04] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-A2DA4C
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 10:59:04
+  Extraction End Timestamp  : ends at: 2026-10-18 10:59:04
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 10:59:06] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-0A0730
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 10:59:04
+  Extraction End Timestamp   : 2026-10-18 10:59:06
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.551s
+======================================================================
+
+C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\transformation.py:393: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  parsed = pd.to_datetime(value, errors="raise")
+============================================================
+[2026-10-18 11:02:18] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 11:02:18] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-C65878
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:02:18
+  Extraction End Timestamp  : ends at: 2026-10-18 11:02:18
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 11:02:18] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-A8FD6F
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:02:18
+  Extraction End Timestamp  : ends at: 2026-10-18 11:02:18
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 11:02:19] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-2E3F7D
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 11:02:18
+  Extraction End Timestamp   : 2026-10-18 11:02:19
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.332s
+======================================================================
+
+============================================================
+[2026-10-18 11:08:59] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 11:08:59] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-89A129
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:08:59
+  Extraction End Timestamp  : ends at: 2026-10-18 11:08:59
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.006s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 11:08:59] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-421CBB
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:08:59
+  Extraction End Timestamp  : ends at: 2026-10-18 11:08:59
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 11:09:02] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-10EAD2
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 11:08:59
+  Extraction End Timestamp   : 2026-10-18 11:09:02
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.317s
+======================================================================
+
+============================================================
+[2026-10-18 11:55:28] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-10-18 11:55:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-065D99
+  Table or File Name        : All Products - Cleaned.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:55:28
+  Extraction End Timestamp  : ends at: 2026-10-18 11:55:28
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.005s
+======================================================================
+
+
+
+
+======================================================================
+[2026-10-18 11:55:28] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261018-717179
+  Table or File Name        : GPC_Sales - make equal.csv
+  Extraction Start Timestamp: starts at: 2026-10-18 11:55:28
+  Extraction End Timestamp  : ends at: 2026-10-18 11:55:28
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.003s
+======================================================================
+
+
+
+======================================================================
+[2026-10-18 11:55:30] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261018-625CCB
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-10-18 11:55:28
+  Extraction End Timestamp   : 2026-10-18 11:55:30
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 7
+  Number of Records Extracted: 7
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-09-13
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.508s
+======================================================================
+
+============================================================
+[2026-11-29 09:32:08] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-11-29 09:32:08] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-016D5C
+  Table or File Name        : products.csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:32:08
+  Extraction End Timestamp  : ends at: 2026-11-29 09:32:08
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 3
+  Number of Records Extracted: 3
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.003s
+======================================================================
+
+
+
+
+======================================================================
+[2026-11-29 09:32:08] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-4BBC59
+  Table or File Name        : sales (1).csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:32:08
+  Extraction End Timestamp  : ends at: 2026-11-29 09:32:08
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 4
+  Number of Records Extracted: 4
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.002s
+======================================================================
+
+
+
+======================================================================
+[2026-11-29 09:32:10] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-28ECAF
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:32:08
+  Extraction End Timestamp   : 2026-11-29 09:32:10
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.728s
+======================================================================
+
+============================================================
+[2026-11-29 09:34:06] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-11-29 09:34:06] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-5CA2A7
+  Table or File Name        : products.csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:34:06
+  Extraction End Timestamp  : ends at: 2026-11-29 09:34:06
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 3
+  Number of Records Extracted: 3
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.002s
+======================================================================
+
+
+
+
+======================================================================
+[2026-11-29 09:34:06] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-25CBE7
+  Table or File Name        : sales (1).csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:34:06
+  Extraction End Timestamp  : ends at: 2026-11-29 09:34:06
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 4
+  Number of Records Extracted: 4
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.001s
+======================================================================
+
+
+
+======================================================================
+[2026-11-29 09:34:07] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-FD3127
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:34:06
+  Extraction End Timestamp   : 2026-11-29 09:34:07
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.346s
+======================================================================
+
+============================================================
+[2026-11-29 09:36:16] 🚀 STARTING CSV EXTRACTION BATCH
+============================================================
+
+
+======================================================================
+[2026-11-29 09:36:16] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-DA4117
+  Table or File Name        : products.csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:36:16
+  Extraction End Timestamp  : ends at: 2026-11-29 09:36:16
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 3
+  Number of Records Extracted: 3
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.004s
+======================================================================
+
+
+
+
+======================================================================
+[2026-11-29 09:36:16] 📋 EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID           : RUN-20261129-F3329A
+  Table or File Name        : sales (1).csv
+  Extraction Start Timestamp: starts at: 2026-11-29 09:36:16
+  Extraction End Timestamp  : ends at: 2026-11-29 09:36:16
+  Extraction Status         : SUCCESS
+  Number of Records Read    : 4
+  Number of Records Extracted: 4
+  Number of Records Rejected: 0
+  Extraction Window         : N/A for CSV files
+  Validation Results        : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration       : 0.003s
+======================================================================
+
+
+
+======================================================================
+[2026-11-29 09:36:21] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-744E61
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:36:16
+  Extraction End Timestamp   : 2026-11-29 09:36:21
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 4.369s
+======================================================================
+
+
+=== UNIFIED EXTRACTION LOG ===
+============================================================
+[2026-11-29 09:48:52] STARTING CSV EXTRACTION BATCH
+============================================================
+
+======================================================================
+[2026-11-29 09:48:52] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-425478
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 09:48:52
+  Extraction End Timestamp   : 2026-11-29 09:48:52
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 3
+  Number of Records Extracted: 3
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.004s
+======================================================================
+
+
+======================================================================
+[2026-11-29 09:48:52] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-D1E249
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 09:48:52
+  Extraction End Timestamp   : 2026-11-29 09:48:52
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 4
+  Number of Records Extracted: 4
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.002s
+======================================================================
+
+============================================================
+[2026-11-29 09:48:52] STARTING SUPABASE EXTRACTION
+============================================================
+
+======================================================================
+[2026-11-29 09:48:53] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-C44E2B
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:48:52
+  Extraction End Timestamp   : 2026-11-29 09:48:53
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.706s
+======================================================================
+
+============================================================
+[2026-11-29 09:55:40] STARTING CSV EXTRACTION BATCH
+============================================================
+
+======================================================================
+[2026-11-29 09:55:40] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-9F6E65
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 09:55:40
+  Extraction End Timestamp   : 2026-11-29 09:55:40
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 53
+  Number of Records Extracted: 53
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.002s
+======================================================================
+
+
+======================================================================
+[2026-11-29 09:55:40] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-49BFB1
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 09:55:40
+  Extraction End Timestamp   : 2026-11-29 09:55:40
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 54
+  Number of Records Extracted: 54
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.001s
+======================================================================
+
+============================================================
+[2026-11-29 09:55:40] STARTING SUPABASE EXTRACTION
+============================================================
+
+======================================================================
+[2026-11-29 09:55:41] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-0E8D62
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:55:40
+  Extraction End Timestamp   : 2026-11-29 09:55:41
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.233s
+======================================================================
+
+============================================================
+[2026-11-29 09:57:10] STARTING CSV EXTRACTION BATCH
+============================================================
+
+======================================================================
+[2026-11-29 09:57:10] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-40F321
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 09:57:10
+  Extraction End Timestamp   : 2026-11-29 09:57:10
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 53
+  Number of Records Extracted: 53
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.002s
+======================================================================
+
+
+======================================================================
+[2026-11-29 09:57:10] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-AA2351
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 09:57:10
+  Extraction End Timestamp   : 2026-11-29 09:57:10
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 54
+  Number of Records Extracted: 54
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.001s
+======================================================================
+
+============================================================
+[2026-11-29 09:57:10] STARTING SUPABASE EXTRACTION
+============================================================
+
+======================================================================
+[2026-11-29 09:57:10] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-274B4F
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 09:57:10
+  Extraction End Timestamp   : 2026-11-29 09:57:10
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.821s
+======================================================================
+
+======================================================================
+[2026-11-29 10:05:16] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-3A0022
+  Batch ID: BATCH-20261129-11FB8D
+======================================================================
+
+======================================================================
+[2026-11-29 10:05:16] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-767303
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 10:05:16
+  Extraction End Timestamp   : 2026-11-29 10:05:16
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : QUARANTINED (53 rejected)
+  Error Message or Error Code: All 53 product records failed validation and were quarantined
+  Extraction Duration        : 0.010s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:05:16] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-F22448
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 10:05:16
+  Extraction End Timestamp   : 2026-11-29 10:05:16
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 54
+  Number of Records Extracted: 9
+  Number of Records Rejected : 45
+  Extraction Window          : N/A for CSV files
+  Validation Results         : QUARANTINED (45 rejected)
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.013s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:05:20] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-AC6477
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 10:05:16
+  Extraction End Timestamp   : 2026-11-29 10:05:20
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 4.450s
+======================================================================
+
+======================================================================
+[2026-11-29 10:05:20] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-3A0022
+  Batch ID        : BATCH-20261129-11FB8D
+  Records         : read=132, extracted=34, quarantined=98
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (98 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid decimal value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid integer value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-06 | count=8 | reason=Invalid sales_date
+  Rejection Rate  : 74.242%
+  Extraction Status: FAILED
+  Issue           : All 53 product records failed validation and were quarantined | Rejection rate 74.24% exceeds maximum allowed 1.00%
+  Duration        : 4.48s
+======================================================================
+======================================================================
+[2026-11-29 10:09:45] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-E46DB8
+  Batch ID: BATCH-20261129-1D9397
+======================================================================
+
+======================================================================
+[2026-11-29 10:09:45] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-F2DF88
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 10:09:45
+  Extraction End Timestamp   : 2026-11-29 10:09:45
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : QUARANTINED (53 rejected)
+  Error Message or Error Code: All 53 product records failed validation and were quarantined
+  Extraction Duration        : 0.008s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:09:45] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-1AAADB
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 10:09:45
+  Extraction End Timestamp   : 2026-11-29 10:09:45
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 54
+  Number of Records Extracted: 9
+  Number of Records Rejected : 45
+  Extraction Window          : N/A for CSV files
+  Validation Results         : QUARANTINED (45 rejected)
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.014s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:09:46] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-2BF6AD
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 10:09:45
+  Extraction End Timestamp   : 2026-11-29 10:09:46
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.042s
+======================================================================
+
+======================================================================
+[2026-11-29 10:09:46] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-E46DB8
+  Batch ID        : BATCH-20261129-1D9397
+  Records         : read=132, extracted=34, quarantined=98
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (98 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid decimal value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid integer value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in quantity
+  Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in unit_sold
+  Rejection breakdown | dataset=sales | rule=C-06 | count=8 | reason=Invalid sales_date
+  Rejection Rate  : 74.242%
+  Extraction Status: FAILED
+  Issue           : All 53 product records failed validation and were quarantined | Rejection rate 74.24% exceeds maximum allowed 1.00%
+  Duration        : 1.07s
+======================================================================
+======================================================================
+[2026-11-29 10:16:57] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-A8A42A
+  Batch ID: BATCH-20261129-06DC48
+======================================================================
+
+======================================================================
+[2026-11-29 10:16:57] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-4EAC70
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 10:16:57
+  Extraction End Timestamp   : 2026-11-29 10:16:57
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 53/53 records quarantined)
+  Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+  Extraction Duration        : 0.009s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:16:57] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-CD9D59
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 10:16:57
+  Extraction End Timestamp   : 2026-11-29 10:16:57
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.016s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:16:58] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-84CFA0
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 10:16:57
+  Extraction End Timestamp   : 2026-11-29 10:16:58
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.365s
+======================================================================
+
+======================================================================
+[2026-11-29 10:16:58] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-A8A42A
+  Batch ID        : BATCH-20261129-06DC48
+  Records         : read=132, extracted=25, quarantined=107
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+  Rejection breakdown | dataset=sales | rule=C-05 | count=47 | reason=Sales product does not match a Product record
+  Rejection Rate  : 81.061%
+  Extraction Status: FAILED
+  Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+  Duration        : 1.40s
+======================================================================
+======================================================================
+[2026-11-29 10:17:57] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-C34838
+  Batch ID: BATCH-20261129-7E46F8
+======================================================================
+
+======================================================================
+[2026-11-29 10:17:57] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-2C1CF1
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 10:17:57
+  Extraction End Timestamp   : 2026-11-29 10:17:57
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 53/53 records quarantined)
+  Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+  Extraction Duration        : 0.008s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:17:57] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-828EA2
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 10:17:57
+  Extraction End Timestamp   : 2026-11-29 10:17:57
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.013s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:17:58] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-DBC2B4
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 10:17:57
+  Extraction End Timestamp   : 2026-11-29 10:17:58
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.198s
+======================================================================
+
+======================================================================
+[2026-11-29 10:17:58] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-C34838
+  Batch ID        : BATCH-20261129-7E46F8
+  Records         : read=132, extracted=25, quarantined=107
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+  Rejection breakdown | dataset=sales | rule=C-05 | count=47 | reason=Sales product does not match a Product record
+  Rejection Rate  : 81.061%
+  Extraction Status: FAILED
+  Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+  Duration        : 1.23s
+======================================================================
+
+======================================================================
+[2026-11-29 10:28:52] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-6D26BD
+  Batch ID: BATCH-20261129-1465D9
+======================================================================
+
+======================================================================
+[2026-11-29 10:28:52] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-8CBC41
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 10:28:52
+  Extraction End Timestamp   : 2026-11-29 10:28:52
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 53/53 records quarantined)
+  Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+  Extraction Duration        : 0.009s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:28:52] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-1EC1E0
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 10:28:52
+  Extraction End Timestamp   : 2026-11-29 10:28:52
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.019s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:28:54] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-BEEEE9
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 10:28:52
+  Extraction End Timestamp   : 2026-11-29 10:28:54
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.188s
+======================================================================
+
+======================================================================
+[2026-11-29 10:28:54] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-6D26BD
+  Batch ID        : BATCH-20261129-1465D9
+  Records         : read=132, extracted=25, quarantined=107
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+  Rejection breakdown | dataset=sales | rule=C-05 | count=47 | reason=Sales product does not match a Product record
+  Rejection Rate  : 81.061%
+  Extraction Status: FAILED
+  Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+  Duration        : 1.23s
+======================================================================
+======================================================================
+[2026-11-29 10:38:05] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261129-FF043B
+  Batch ID: BATCH-20261129-FB22FA
+======================================================================
+
+======================================================================
+[2026-11-29 10:38:05] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-737ABD
+  Table or File Name         : products.csv
+  Extraction Start Timestamp : 2026-11-29 10:38:05
+  Extraction End Timestamp   : 2026-11-29 10:38:05
+  Extraction Status          : FAILED
+  Number of Records Read     : 53
+  Number of Records Extracted: 0
+  Number of Records Rejected : 53
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 53/53 records quarantined)
+  Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+  Extraction Duration        : 0.016s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:38:05] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-660D9D
+  Table or File Name         : sales (1).csv
+  Extraction Start Timestamp : 2026-11-29 10:38:05
+  Extraction End Timestamp   : 2026-11-29 10:38:05
+  Extraction Status          : FAILED
+  Number of Records Read     : 54
+  Number of Records Extracted: 0
+  Number of Records Rejected : 54
+  Extraction Window          : N/A for CSV files
+  Validation Results         : FAIL (all 54/54 records quarantined)
+  Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+  Extraction Duration        : 0.015s
+======================================================================
+
+
+======================================================================
+[2026-11-29 10:38:06] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261129-F8AD0A
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-11-29 10:38:05
+  Extraction End Timestamp   : 2026-11-29 10:38:06
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.295s
+======================================================================
+
+======================================================================
+[2026-11-29 10:38:06] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261129-FF043B
+  Batch ID        : BATCH-20261129-FB22FA
+  Records         : read=132, extracted=25, quarantined=107
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+  Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+  Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+  Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+  Rejection breakdown | dataset=sales | rule=C-02 | count=54 | reason=Missing or unspecified brand
+  Rejection Rate  : 81.061%
+  Extraction Status: FAILED
+  Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+  Duration        : 1.33s
+======================================================================

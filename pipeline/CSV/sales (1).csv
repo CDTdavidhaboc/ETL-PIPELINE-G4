@@ -1,0 +1,55 @@
+﻿Brand,Product,Category,Sales Date,Quantity,Unit Sold,Season
+Sample Brand,White Paint GALLON,Paint,2026-10-15,-5,2250,Rainy
+Sample Brand,Unknown Product LITER,Paint,2026-10-16,3,750,Rainy
+Sample Brand,White Paint GALLON,Paint,invalid-date,2,900,Dry
+Sample Brand,Blue Paint LITER,Paint,2026-04-11,4,-1000,Dry
+Sample Brand,White Paint GALLON,Paint,2026-10-17,-2,900,Rainy
+Sample Brand,Unknown Paint #01,Paint,2026-10-18,3,750,Rainy
+Sample Brand,Blue Paint LITER,Paint,not-a-date,4,1000,Dry
+Sample Brand,White Paint GALLON,Paint,2026-04-12,2,-900,Dry
+Sample Brand,,Paint,2026-10-19,5,1250,Rainy
+Sample Brand,White Paint GALLON,Paint,2026-10-20,THREE,1350,Rainy
+Sample Brand,Blue Paint LITER,Paint,2026-04-13,4,BAD_TOTAL,Dry
+Sample Brand,Unknown Paint #02,Paint,2026-10-21,2,500,Rainy
+Sample Brand,White Paint GALLON,Paint,2026-99-99,3,1350,Dry
+Sample Brand,Blue Paint LITER,Paint,2026-10-22,-6,1500,Rainy
+Sample Brand,,Paint,2026-04-14,1,450,Dry
+Sample Brand,White Paint GALLON,Paint,2026-10-23,5,-2250,Rainy
+Sample Brand,Blue Paint LITER,Paint,2026-04-15,TWO,500,Dry
+Sample Brand,White Paint GALLON,Paint,2026-10-24,3,INVALID_AMT,Rainy
+Sample Brand,Unknown Paint #03,Paint,2026-04-16,4,1800,Dry
+Sample Brand,Blue Paint LITER,Paint,invalid-dt-01,2,500,Rainy
+Sample Brand,White Paint GALLON,Paint,2026-10-25,-1,450,Rainy
+Sample Brand,,Paint,2026-04-17,3,750,Dry
+Sample Brand,Blue Paint LITER,Paint,2026-10-26,4,-1000,Rainy
+Sample Brand,White Paint GALLON,Paint,2026-04-18,2.5,1125,Dry
+Sample Brand,Blue Paint LITER,Paint,2026-10-27,5,ERR_VAL,Rainy
+Sample Brand,Unknown Paint #04,Paint,2026-04-19,1,250,Dry
+Sample Brand,White Paint GALLON,Paint,99/99/2026,2,900,Rainy
+Sample Brand,Blue Paint LITER,Paint,2026-10-28,-3,750,Rainy
+Sample Brand,,Paint,2026-04-20,4,1800,Dry
+Sample Brand,White Paint GALLON,Paint,2026-10-29,2,-900,Rainy
+Sample Brand,Blue Paint LITER,Paint,2026-04-21,FIVE,1250,Dry
+Sample Brand,White Paint GALLON,Paint,2026-10-30,3,NOT_A_DEC,Rainy
+Sample Brand,Unknown Paint #05,Paint,2026-04-22,2,500,Dry
+Sample Brand,Blue Paint LITER,Paint,bad-date-02,4,1000,Rainy
+Sample Brand,White Paint GALLON,Paint,2026-10-31,-7,3150,Rainy
+Sample Brand,,Paint,2026-04-23,2,900,Dry
+Sample Brand,Blue Paint LITER,Paint,2026-11-01,3,-750,Rainy
+Sample Brand,White Paint GALLON,Paint,2026-04-24,FOUR,1800,Dry
+Sample Brand,Blue Paint LITER,Paint,2026-11-02,1,BAD_NUM,Rainy
+Sample Brand,Unknown Paint #06,Paint,2026-04-25,5,2250,Dry
+Sample Brand,White Paint GALLON,Paint,2026-13-45,2,900,Rainy
+Sample Brand,Blue Paint LITER,Paint,2026-11-03,-4,1000,Rainy
+Sample Brand,,Paint,2026-04-26,3,1350,Dry
+Sample Brand,White Paint GALLON,Paint,2026-11-04,6,-2700,Rainy
+Sample Brand,Blue Paint LITER,Paint,2026-04-27,ONE,250,Dry
+Sample Brand,White Paint GALLON,Paint,2026-11-05,2,WRONG_DEC,Rainy
+Sample Brand,Unknown Paint #07,Paint,2026-04-28,4,1000,Dry
+Sample Brand,Blue Paint LITER,Paint,no-date-here,3,750,Rainy
+Sample Brand,White Paint GALLON,Paint,2026-11-06,-9,4050,Rainy
+Sample Brand,,Paint,2026-04-29,2,500,Dry
+Sample Brand,Blue Paint LITER,Paint,2026-11-07,5,-1250,Rainy
+Sample Brand,White Paint GALLON,Paint,2026-04-30,SEVEN,3150,Dry
+Sample Brand,Blue Paint LITER,Paint,2026-11-08,2,NAN_VAL,Rainy
+Sample Brand,Unknown Paint #08,Paint,2026-05-01,3,1350,Dry

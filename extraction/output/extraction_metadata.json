@@ -1,0 +1,23 @@
+{
+  "run_id": "EXT-20261129-FF043B",
+  "batch_id": "BATCH-20261129-FB22FA",
+  "start_timestamp": "2026-11-29T02:38:05+00:00",
+  "end_timestamp": "2026-11-29T02:38:06+00:00",
+  "status": "FAILED",
+  "records_read": 132,
+  "records_extracted": 25,
+  "records_rejected": 107,
+  "rejection_rate_pct": 81.061,
+  "quarantine_file": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\extraction\\output\\quarantine.csv",
+  "extracted_files": {
+    "products": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\extraction\\output\\products_extracted.csv",
+    "sales": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\extraction\\output\\sales_extracted.csv",
+    "paint_analysis": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\extraction\\output\\paint_analysis_extracted.csv"
+  },
+  "errors": [
+    "All 53 records in products.csv failed validation and were quarantined",
+    "All 54 records in sales (1).csv failed validation and were quarantined",
+    "Rejection rate 81.06% exceeds maximum allowed 1.00%"
+  ],
+  "duration_seconds": 1.333
+}

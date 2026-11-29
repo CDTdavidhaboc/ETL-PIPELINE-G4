@@ -21,3 +21,26 @@
 2026-11-15 10:03:48 | INFO | ------------------------------------------------------------------------------
 2026-11-15 10:03:48 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.181s
 2026-11-15 10:03:48 | INFO | ==============================================================================
+2026-11-29 09:34:09 | INFO | ==============================================================================
+2026-11-29 09:34:09 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-11-29 09:34:09 | INFO |   Run ID               : LOAD-20261129-DE61BC
+2026-11-29 09:34:09 | INFO |   Transformation Run ID: TR-20261129-A05BDD
+2026-11-29 09:34:09 | INFO |   Batch ID             : BATCH-20261129-372AEF
+2026-11-29 09:34:09 | INFO |   Batch Window         : Full available source data
+2026-11-29 09:34:09 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261129-372AEF.db)
+2026-11-29 09:34:09 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-11-29 09:34:09 | INFO | ------------------------------------------------------------------------------
+2026-11-29 09:34:09 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-11-29 09:34:09 | INFO | ------------------------------------------------------------------------------
+2026-11-29 09:34:09 | INFO | TABLE LOAD METRICS:
+2026-11-29 09:34:09 | INFO |   product_table        | type=INCREMENTAL | start=2026-11-29 09:34:09 | end=2026-11-29 09:34:09 | duration=0.002s | received=3 | inserted=3 | updated=0 | rejected=0 | status=SUCCESS
+2026-11-29 09:34:09 | INFO |   sales_table          | type=INCREMENTAL | start=2026-11-29 09:34:09 | end=2026-11-29 09:34:09 | duration=0.003s | received=4 | inserted=4 | updated=0 | rejected=0 | status=SUCCESS
+2026-11-29 09:34:09 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-11-29 09:34:09 | end=2026-11-29 09:34:09 | duration=0.004s | received=25 | inserted=19 | updated=6 | rejected=0 | status=SUCCESS
+2026-11-29 09:34:09 | INFO | ------------------------------------------------------------------------------
+2026-11-29 09:34:09 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-11-29 09:34:09 | INFO |   Reconciled Totals    : sales.unit_sold: src=4,900.00 vs db=4,900.00; sales.quantity: src=14 vs db=14; product.estimated_price_php: src=1,100.00 vs db=1,100.00
+2026-11-29 09:34:09 | INFO |   Seasonal Sales       : Dry Season (2 rows): sales=1,900.00 (src=1,900.00), qty=6 | Rainy Season (2 rows): sales=3,000.00 (src=3,000.00), qty=8
+2026-11-29 09:34:09 | INFO |   Optional Null Rates  : category nulls=0/3 (0.00%), brand nulls=0/3 (0.00%)
+2026-11-29 09:34:09 | INFO | ------------------------------------------------------------------------------
+2026-11-29 09:34:09 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.064s
+2026-11-29 09:34:09 | INFO | ==============================================================================

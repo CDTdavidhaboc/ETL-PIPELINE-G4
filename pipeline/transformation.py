@@ -67,8 +67,11 @@ LOG_DIR.mkdir(parents=True, exist_ok=True)
 OUTPUT_DIR = PROJECT_ROOT / "transformation" / "output"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
+EXTRACTION_OUTPUT_DIR = PROJECT_ROOT / "extraction" / "output"
+EXTRACTION_METADATA_FILE = EXTRACTION_OUTPUT_DIR / "extraction_metadata.json"
+
 TRANSFORMATION_LOG = LOG_DIR / "transformation.log"
-QUARANTINE_FILE = OUTPUT_DIR / "quarantine.csv"
+QUARANTINE_FILE = EXTRACTION_OUTPUT_DIR / "quarantine.csv"
 
 CODE_VERSION = "1.4.0"
 RULES_VERSION = "1.4.0"
@@ -144,20 +147,41 @@ def load_module(module_name: str, path: Path):
 
 
 def get_extracted_data() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, str]:
-    """Run the existing extraction functions and return their DataFrames."""
-    csv_script = find_script("csv_extraction.py")
-    analysis_script = find_script("analysis_extraction.py")
+    """
+    Read validated datasets handed over by Stage 1 (`pipeline/extraction.py`).
+    Refuses to run if Stage 1 extraction failed or did not produce handover files.
+    """
+    if not EXTRACTION_METADATA_FILE.exists():
+        raise FileNotFoundError(
+            f"Missing extraction metadata: {EXTRACTION_METADATA_FILE}. "
+            "Run Stage 1 (`pipeline/extraction.py`) first."
+        )
 
-    csv_module = load_module("paintelligent_csv_extraction", csv_script)
-    analysis_module = load_module("paintelligent_analysis_extraction", analysis_script)
+    with open(EXTRACTION_METADATA_FILE, "r", encoding="utf-8") as fh:
+        meta = json.load(fh)
 
-    products_df, sales_df = csv_module.extract_both_csvs()
-    analysis_df = analysis_module.extract_specific_columns(
-        "paint_analysis_history",
-        ["color_hex", "rgb", "paint_components", "analysis_date"],
-    )
+    ext_status = str(meta.get("status", "UNKNOWN")).upper()
+    if ext_status not in {"SUCCESS", "SUCCESS_WITH_QUARANTINE"}:
+        ext_errors = " | ".join(meta.get("errors", [])) or "See logs/extraction.log"
+        raise RuntimeError(
+            f"Stage 1 Extraction did not succeed (status={ext_status}): {ext_errors}. "
+            "Transformation will not run."
+        )
 
-    return products_df, sales_df, analysis_df, "NOT_RETURNED_BY_EXTRACTOR"
+    extracted_files = meta.get("extracted_files", {})
+    products_path = Path(extracted_files.get("products", EXTRACTION_OUTPUT_DIR / "products_extracted.csv"))
+    sales_path = Path(extracted_files.get("sales", EXTRACTION_OUTPUT_DIR / "sales_extracted.csv"))
+    paint_path = Path(extracted_files.get("paint_analysis", EXTRACTION_OUTPUT_DIR / "paint_analysis_extracted.csv"))
+
+    for label, path in [("products", products_path), ("sales", sales_path), ("paint_analysis", paint_path)]:
+        if not path.exists():
+            raise FileNotFoundError(f"Missing extracted handover file for {label}: {path}")
+
+    products_df = pd.read_csv(products_path, encoding="utf-8-sig")
+    sales_df = pd.read_csv(sales_path, encoding="utf-8-sig")
+    analysis_df = pd.read_csv(paint_path, encoding="utf-8-sig")
+
+    return products_df, sales_df, analysis_df, str(meta.get("run_id", "UNKNOWN"))
 
 
 # ---------------------------------------------------------------------------
@@ -712,8 +736,18 @@ def transform_sales(
                 row_modified = True
             row_data[column] = cleaned
 
+        brand_text = str(row_data["brand"]).strip().casefold() if not is_blank(row_data["brand"]) else ""
+        if not brand_text or brand_text in {
+            "sample brand", "unknown", "unknown brand", "unspecified",
+            "no brand", "none", "null", "n/a", "na", "test", "test brand",
+        }:
+            rejection = ("C-02", "Missing or unspecified brand")
+
+        prod_text = str(row_data["product"]).strip().casefold() if not is_blank(row_data["product"]) else ""
         if is_blank(row_data["product"]):
-            rejection = ("C-02", "Missing product reference")
+            rejection = rejection or ("C-02", "Missing product reference")
+        elif prod_text.startswith("unknown") or "unknown paint" in prod_text or "unknown product" in prod_text:
+            rejection = rejection or ("C-05", "Unknown or placeholder product in sales")
         elif product_names:
             product_key = normalize_product_key(row_data["product"])
             canonical_name = product_name_by_key.get(product_key)
@@ -882,9 +916,6 @@ def run_transformation() -> int:
         pd.DataFrame(columns=columns).to_csv(
             OUTPUT_DIR / filename, index=False, encoding="utf-8-sig"
         )
-    pd.DataFrame(columns=QUARANTINE_COLUMNS).to_csv(
-        QUARANTINE_FILE, index=False, encoding="utf-8-sig"
-    )
 
     try:
         products_raw, sales_raw, paint_raw, parent_run_id = get_extracted_data()
@@ -948,9 +979,6 @@ def run_transformation() -> int:
         )
         paint.to_csv(
             OUTPUT_DIR / "paint_analysis_transformed.csv", index=False, encoding="utf-8-sig"
-        )
-        pd.DataFrame(quarantine, columns=QUARANTINE_COLUMNS).to_csv(
-            QUARANTINE_FILE, index=False, encoding="utf-8-sig"
         )
 
         # Log the resulting schemas and a small profile of the actual outputs.
@@ -1029,24 +1057,6 @@ def run_transformation() -> int:
         short_error = f"{type(exc).__name__}: {exc}"
         errors.append(short_error)
         logger.exception("Transformation stopped: %s", short_error)
-
-        try:
-            quarantine_df = pd.DataFrame(quarantine, columns=QUARANTINE_COLUMNS)
-            quarantine_df.to_csv(QUARANTINE_FILE, index=False, encoding="utf-8-sig")
-            logger.info(
-                "Quarantine file updated after failure: %s (%d records)",
-                QUARANTINE_FILE, len(quarantine_df),
-            )
-            for _, quarantine_row in quarantine_df.iterrows():
-                logger.info(
-                    "Dataset: %s | Source row: %s | Rule ID: %s | Reason: %s",
-                    quarantine_row["source_dataset"],
-                    quarantine_row["source_row_number"],
-                    quarantine_row["rule_id"],
-                    quarantine_row["quarantine_reason"],
-                )
-        except Exception:
-            logger.exception("Could not write quarantine.csv after failure")
 
     end_ts = timestamp()
     duration_seconds = round(time.perf_counter() - start_clock, 3)

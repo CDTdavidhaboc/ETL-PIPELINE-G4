@@ -1,12 +1,12 @@
 {
-  "run_id": "LOAD-20261115-A45343",
-  "transformation_run_id": "TR-20261018-F8AA3D",
-  "batch_id": "BATCH-20261018-0B474A",
-  "batch_window": "2025-01-01 to 2025-12-31",
+  "run_id": "LOAD-20261129-DE61BC",
+  "transformation_run_id": "TR-20261129-A05BDD",
+  "batch_id": "BATCH-20261129-372AEF",
+  "batch_window": "Full available source data",
   "target_database": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\load\\paintelligent.db",
-  "load_start_ts": "2026-11-15 10:03:48",
-  "load_end_ts": "2026-11-15 10:03:48",
-  "load_duration_sec": 0.181,
+  "load_start_ts": "2026-11-29 09:34:09",
+  "load_end_ts": "2026-11-29 09:34:09",
+  "load_duration_sec": 0.064,
   "status": "SUCCESS",
   "acceptance_decision": "APPROVED",
   "pre_load_result": "PASS",
@@ -20,47 +20,47 @@
     "product_table": {
       "table_name": "product_table",
       "load_type": "INCREMENTAL",
-      "load_start_ts": "2026-11-15 10:03:48",
-      "load_end_ts": "2026-11-15 10:03:48",
-      "load_duration_sec": 0.049,
-      "records_received": 579,
-      "records_inserted": 0,
-      "records_updated": 579,
+      "load_start_ts": "2026-11-29 09:34:09",
+      "load_end_ts": "2026-11-29 09:34:09",
+      "load_duration_sec": 0.002,
+      "records_received": 3,
+      "records_inserted": 3,
+      "records_updated": 0,
       "records_rejected": 0
     },
     "sales_table": {
       "table_name": "sales_table",
       "load_type": "INCREMENTAL",
-      "load_start_ts": "2026-11-15 10:03:48",
-      "load_end_ts": "2026-11-15 10:03:48",
-      "load_duration_sec": 0.06,
-      "records_received": 796,
-      "records_inserted": 796,
+      "load_start_ts": "2026-11-29 09:34:09",
+      "load_end_ts": "2026-11-29 09:34:09",
+      "load_duration_sec": 0.003,
+      "records_received": 4,
+      "records_inserted": 4,
       "records_updated": 0,
       "records_rejected": 0
     },
     "paint_analysis_table": {
       "table_name": "paint_analysis_table",
       "load_type": "INCREMENTAL",
-      "load_start_ts": "2026-11-15 10:03:48",
-      "load_end_ts": "2026-11-15 10:03:48",
-      "load_duration_sec": 0.002,
-      "records_received": 7,
-      "records_inserted": 0,
-      "records_updated": 7,
+      "load_start_ts": "2026-11-29 09:34:09",
+      "load_end_ts": "2026-11-29 09:34:09",
+      "load_duration_sec": 0.004,
+      "records_received": 25,
+      "records_inserted": 19,
+      "records_updated": 6,
       "records_rejected": 0
     }
   },
   "seasonal_sales_metrics": {
     "dry_season": {
-      "rows": 368,
-      "unit_sold_sum": 273670.0,
-      "quantity_sum": 974
+      "rows": 2,
+      "unit_sold_sum": 1900.0,
+      "quantity_sum": 6
     },
     "rainy_season": {
-      "rows": 428,
-      "unit_sold_sum": 301140.0,
-      "quantity_sum": 1077
+      "rows": 2,
+      "unit_sold_sum": 3000.0,
+      "quantity_sum": 8
     }
   }
 }

@@ -113,24 +113,24 @@
     | Rule ID | Rule name | Dataset and field | Condition | Current action |
     |---|---|---|---|---|
     | C-01 | Text trimming | Product: `product_name`, `category`, `brand`; Sales: `brand`, `product`, `category`, `season`; Paint Analysis: `id`, `color`, `rgb`, `paint_components` | A text value has leading or trailing whitespace. | Trim leading and trailing whitespace. The script tracks a record as modified when it detects a change. |
-    | C-02 | Required identifying value | Products: `product_name`; Sales: `product` | Product name or Sales product reference is blank or missing. | Quarantine the record. |
+    | C-02 | Required identifying value | Products: `product_name`; Sales: `product`, `brand` | Product name or Sales product reference is blank, missing, or an unknown/placeholder name (e.g., `Unknown Paint`, `Unknown Product`); or Sales `brand` is blank or an unspecified placeholder (e.g., `Sample Brand`, `Unknown`, `Unspecified`, `No Brand`, `N/A`, `None`, `Test Brand`). | Quarantine the record. |
     | C-03 | Numeric validation | Products: `unit_purchase_price`, `estimated_price_php`, `stocks`; Sales: `quantity`, `unit_sold` | A nonblank numeric value cannot be converted, or a value violates a nonnegative constraint. | Quarantine the record. Stock and quantity must be whole numbers. Negative prices, stocks, quantities, or sales amounts are rejected. |
     | C-04 | Duplicate Paint Analysis ID | Paint Analysis: `id` | A nonblank ID has already appeared in the same input dataset. | Quarantine the later record with the duplicate ID. Blank IDs are not rejected by this duplicate check. |
-    | C-05 | Sales product-reference check | Sales: `product`; Products: `product_name` | A nonblank Sales product reference does not match any nonblank accepted Product name, when the accepted Product list is nonempty. | Quarantine the Sales record as unmatched. Matching is case-insensitive and trims leading/trailing spaces; it is not fuzzy matching. |
+    | C-05 | Sales product-reference check | Sales: `product`; Products: `product_name` | A Sales product reference is an unknown/placeholder product (e.g., `Unknown Paint`, `Unknown Product`) or does not match any nonblank accepted Product name. | Quarantine the Sales record as unmatched. Matching is case-insensitive and trims leading/trailing spaces; it is not fuzzy matching. |
     | C-06 | Date validation | Sales: `sales_date`; Paint Analysis: `analysis_date` | A nonblank date cannot be parsed. | Quarantine the record. Valid Sales dates are output as date strings; valid analysis dates are output as ISO-formatted datetime strings. |
     | C-07 | RGB validation | Paint Analysis: `rgb` | A nonblank RGB value does not have an accepted three-channel structure or contains a channel outside 0–255. | Quarantine the record. Missing RGB values are allowed by this rule. |
     | C-08 | Paint-component JSON validation | Paint Analysis: `paint_components` | A string begins with `{` or `[` but is not valid JSON. | Quarantine the record. Blank values and ordinary text that does not begin with `{` or `[` pass this check. |
     ## 3.3 Missing Values and Optional Fields
     The current script does not require every field to be populated.
     ### Products
-    - `product_name` is required. A blank value is rejected under `C-02`.
+    - `product_name` is required. A blank or unknown/placeholder product name is rejected under `C-02`.
     - `unit_purchase_price` and `estimated_price_php` may be missing. If supplied as nonblank values, they must be convertible to decimals and must not be negative.
     - `stocks` may be missing. If supplied as a nonblank value, it must be a whole number and must not be negative.
     - `category` and `brand` may be missing.
     ### Sales
-    - `product` is required. A blank value is rejected under `C-02`.
+    - `product` and `brand` are required. Blank or placeholder brands (e.g., `Sample Brand`, `Unknown`, `Unspecified`, `N/A`) are rejected under `C-02`, and unknown or unmatched products (e.g., `Unknown Paint`, `Unknown Product`) are rejected under `C-05`.
     - `quantity`, `unit_sold`, and `sales_date` may be missing under the current code. If supplied as nonblank values, they must pass their respective conversion and validation rules.
-    - `brand`, `category`, and `season` may be missing.
+    - `category` and `season` may be missing.
     ### Paint Analysis
     - `id`, `color`, `rgb`, `paint_components`, and `analysis_date` may be missing under the current rules.
     - A nonblank duplicate `id` is rejected.

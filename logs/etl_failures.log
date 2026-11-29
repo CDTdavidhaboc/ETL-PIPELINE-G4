@@ -1,0 +1,119 @@
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[2026-11-29 10:09:47] FAILED DETAILS FETCHED FROM LOGS (Stage 1: Extraction and Quarantine)
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+  Log file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\logs\extraction.log
+    -> Extraction Status          : FAILED
+    -> Error Message or Error Code: All 53 product records failed validation and were quarantined
+    -> Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (98 records)
+    -> Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+    -> Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+    -> Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid decimal value in unit_sold
+    -> Rejection breakdown | dataset=sales | rule=C-03 | count=7 | reason=Invalid integer value in quantity
+    -> Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in quantity
+    -> Rejection breakdown | dataset=sales | rule=C-03 | count=8 | reason=Negative value in unit_sold
+    -> Rejection breakdown | dataset=sales | rule=C-06 | count=8 | reason=Invalid sales_date
+    -> Extraction Status: FAILED
+    -> Issue           : All 53 product records failed validation and were quarantined | Rejection rate 74.24% exceeds maximum allowed 1.00%
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[2026-11-29 10:16:58] FAILED DETAILS FETCHED FROM LOGS (Stage 1: Extraction and Quarantine)
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+  Log file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\logs\extraction.log
+    -> Extraction Status          : FAILED
+    -> Validation Results         : FAIL (all 53/53 records quarantined)
+    -> Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+    -> Extraction Status          : FAILED
+    -> Validation Results         : FAIL (all 54/54 records quarantined)
+    -> Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+    -> Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+    -> Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+    -> Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+    -> Rejection breakdown | dataset=sales | rule=C-05 | count=47 | reason=Sales product does not match a Product record
+    -> Extraction Status: FAILED
+    -> Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[2026-11-29 10:17:58] FAILED DETAILS FETCHED FROM LOGS (Stage 1: Extraction and Quarantine)
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+  Log file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\logs\extraction.log
+    -> Extraction Status          : FAILED
+    -> Validation Results         : FAIL (all 53/53 records quarantined)
+    -> Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+    -> Extraction Status          : FAILED
+    -> Validation Results         : FAIL (all 54/54 records quarantined)
+    -> Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+    -> Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+    -> Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+    -> Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+    -> Rejection breakdown | dataset=sales | rule=C-05 | count=47 | reason=Sales product does not match a Product record
+    -> Extraction Status: FAILED
+    -> Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[2026-11-29 10:28:54] FAILED DETAILS FETCHED FROM LOGS (Stage 1: Extraction and Quarantine)
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+  Log file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\logs\extraction.log
+    -> Extraction Status          : FAILED
+    -> Validation Results         : FAIL (all 53/53 records quarantined)
+    -> Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+    -> Extraction Status          : FAILED
+    -> Validation Results         : FAIL (all 54/54 records quarantined)
+    -> Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+    -> Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+    -> Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+    -> Rejection breakdown | dataset=sales | rule=C-02 | count=7 | reason=Missing product reference
+    -> Rejection breakdown | dataset=sales | rule=C-05 | count=47 | reason=Sales product does not match a Product record
+    -> Extraction Status: FAILED
+    -> Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[2026-11-29 10:38:07] FAILED DETAILS FETCHED FROM LOGS (Stage 1: Extraction and Quarantine)
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+  Log file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\logs\extraction.log
+    -> Extraction Status          : FAILED
+    -> Validation Results         : FAIL (all 53/53 records quarantined)
+    -> Error Message or Error Code: All 53 records in products.csv failed validation and were quarantined
+    -> Extraction Status          : FAILED
+    -> Validation Results         : FAIL (all 54/54 records quarantined)
+    -> Error Message or Error Code: All 54 records in sales (1).csv failed validation and were quarantined
+    -> Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (107 records)
+    -> Rejection breakdown | dataset=products | rule=C-02 | count=11 | reason=Missing required product name
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Invalid decimal value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Invalid decimal value in unit_purchase_price
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=10 | reason=Negative value in estimated_price_php
+    -> Rejection breakdown | dataset=products | rule=C-03 | count=11 | reason=Negative value in unit_purchase_price
+    -> Rejection breakdown | dataset=sales | rule=C-02 | count=54 | reason=Missing or unspecified brand
+    -> Extraction Status: FAILED
+    -> Issue           : All 53 records in products.csv failed validation and were quarantined | All 54 records in sales (1).csv failed validation and were quarantined | Rejection rate 81.06% exceeds maximum allowed 1.00%
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
