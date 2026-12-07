@@ -113,3 +113,302 @@
 2026-11-29 19:55:02 | INFO | ------------------------------------------------------------------------------
 2026-11-29 19:55:02 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.319s
 2026-11-29 19:55:02 | INFO | ==============================================================================
+2026-12-07 14:48:35 | INFO | ==============================================================================
+2026-12-07 14:48:35 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 14:48:35 | INFO |   Run ID               : LOAD-20261207-C2B79D
+2026-12-07 14:48:35 | INFO |   Transformation Run ID: TR-20261207-064DDB
+2026-12-07 14:48:35 | INFO |   Batch ID             : BATCH-20261207-777524
+2026-12-07 14:48:35 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 14:48:35 | INFO |   Target Database      : paintelligent.db (Backup: N/A)
+2026-12-07 14:48:35 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 14:48:35 | INFO | ------------------------------------------------------------------------------
+2026-12-07 14:48:35 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 14:48:35 | INFO | ------------------------------------------------------------------------------
+2026-12-07 14:48:35 | INFO | TABLE LOAD METRICS:
+2026-12-07 14:48:35 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 14:48:35 | end=2026-12-07 14:48:35 | duration=0.067s | received=579 | inserted=579 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 14:48:35 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 14:48:35 | end=2026-12-07 14:48:35 | duration=0.071s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 14:48:35 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 14:48:35 | end=2026-12-07 14:48:35 | duration=0.004s | received=25 | inserted=25 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 14:48:35 | INFO | ------------------------------------------------------------------------------
+2026-12-07 14:48:35 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 14:48:35 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 14:48:35 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 14:48:35 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 14:48:35 | INFO | ------------------------------------------------------------------------------
+2026-12-07 14:48:35 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.255s
+2026-12-07 14:48:35 | INFO | ==============================================================================
+2026-12-07 14:49:42 | INFO | ==============================================================================
+2026-12-07 14:49:42 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 14:49:42 | INFO |   Run ID               : LOAD-20261207-26B91E
+2026-12-07 14:49:42 | INFO |   Transformation Run ID: TR-20261207-10C7CC
+2026-12-07 14:49:42 | INFO |   Batch ID             : BATCH-20261207-B98E6F
+2026-12-07 14:49:42 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 14:49:42 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-B98E6F.db)
+2026-12-07 14:49:42 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 14:49:42 | INFO | ------------------------------------------------------------------------------
+2026-12-07 14:49:42 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 14:49:42 | INFO | ------------------------------------------------------------------------------
+2026-12-07 14:49:42 | INFO | TABLE LOAD METRICS:
+2026-12-07 14:49:42 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 14:49:42 | end=2026-12-07 14:49:42 | duration=0.082s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 14:49:42 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 14:49:42 | end=2026-12-07 14:49:42 | duration=0.100s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 14:49:42 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 14:49:42 | end=2026-12-07 14:49:42 | duration=0.006s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 14:49:42 | INFO | ------------------------------------------------------------------------------
+2026-12-07 14:49:42 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 14:49:42 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 14:49:42 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 14:49:42 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 14:49:42 | INFO | ------------------------------------------------------------------------------
+2026-12-07 14:49:42 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.300s
+2026-12-07 14:49:42 | INFO | ==============================================================================
+2026-12-07 15:20:27 | INFO | ==============================================================================
+2026-12-07 15:20:27 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 15:20:27 | INFO |   Run ID               : LOAD-20261207-93E46E
+2026-12-07 15:20:27 | INFO |   Transformation Run ID: TR-20261207-77B946
+2026-12-07 15:20:27 | INFO |   Batch ID             : BATCH-20261207-6C944E
+2026-12-07 15:20:27 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 15:20:27 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-6C944E.db)
+2026-12-07 15:20:27 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 15:20:27 | INFO | ------------------------------------------------------------------------------
+2026-12-07 15:20:27 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 15:20:27 | INFO | ------------------------------------------------------------------------------
+2026-12-07 15:20:27 | INFO | TABLE LOAD METRICS:
+2026-12-07 15:20:27 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 15:20:26 | end=2026-12-07 15:20:26 | duration=0.104s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 15:20:27 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 15:20:26 | end=2026-12-07 15:20:27 | duration=0.170s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 15:20:27 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 15:20:27 | end=2026-12-07 15:20:27 | duration=0.015s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 15:20:27 | INFO | ------------------------------------------------------------------------------
+2026-12-07 15:20:27 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 15:20:27 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 15:20:27 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 15:20:27 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 15:20:27 | INFO | ------------------------------------------------------------------------------
+2026-12-07 15:20:27 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.434s
+2026-12-07 15:20:27 | INFO | ==============================================================================
+2026-12-07 15:21:14 | INFO | ==============================================================================
+2026-12-07 15:21:14 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 15:21:14 | INFO |   Run ID               : LOAD-20261207-486E47
+2026-12-07 15:21:14 | INFO |   Transformation Run ID: TR-20261207-E874BC
+2026-12-07 15:21:14 | INFO |   Batch ID             : BATCH-20261207-E9C1A3
+2026-12-07 15:21:14 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 15:21:14 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-E9C1A3.db)
+2026-12-07 15:21:14 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 15:21:14 | INFO | ------------------------------------------------------------------------------
+2026-12-07 15:21:14 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 15:21:14 | INFO | ------------------------------------------------------------------------------
+2026-12-07 15:21:14 | INFO | TABLE LOAD METRICS:
+2026-12-07 15:21:14 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 15:21:14 | end=2026-12-07 15:21:14 | duration=0.056s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 15:21:14 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 15:21:14 | end=2026-12-07 15:21:14 | duration=0.082s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 15:21:14 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 15:21:14 | end=2026-12-07 15:21:14 | duration=0.003s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 15:21:14 | INFO | ------------------------------------------------------------------------------
+2026-12-07 15:21:14 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 15:21:14 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 15:21:14 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 15:21:14 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 15:21:14 | INFO | ------------------------------------------------------------------------------
+2026-12-07 15:21:14 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.209s
+2026-12-07 15:21:14 | INFO | ==============================================================================
+2026-12-07 16:16:04 | INFO | ==============================================================================
+2026-12-07 16:16:04 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:16:04 | INFO |   Run ID               : LOAD-20261207-A51452
+2026-12-07 16:16:04 | INFO |   Transformation Run ID: TR-20261207-384765
+2026-12-07 16:16:04 | INFO |   Batch ID             : BATCH-20261207-D19907
+2026-12-07 16:16:04 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:16:04 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-D19907.db)
+2026-12-07 16:16:04 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:16:04 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:16:04 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:16:04 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:16:04 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:16:04 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:16:03 | end=2026-12-07 16:16:04 | duration=0.106s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:16:04 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:16:04 | end=2026-12-07 16:16:04 | duration=0.166s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:16:04 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:16:04 | end=2026-12-07 16:16:04 | duration=0.008s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:16:04 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:16:04 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:16:04 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:16:04 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:16:04 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:16:04 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:16:04 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.396s
+2026-12-07 16:16:04 | INFO | ==============================================================================
+2026-12-07 16:23:58 | INFO | ==============================================================================
+2026-12-07 16:23:58 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:23:58 | INFO |   Run ID               : LOAD-20261207-65AFDE
+2026-12-07 16:23:58 | INFO |   Transformation Run ID: TR-20261207-67301A
+2026-12-07 16:23:58 | INFO |   Batch ID             : BATCH-20261207-C32404
+2026-12-07 16:23:58 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:23:58 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-C32404.db)
+2026-12-07 16:23:58 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:23:58 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:23:58 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:23:58 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:23:58 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:23:58 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:23:58 | end=2026-12-07 16:23:58 | duration=0.069s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:23:58 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:23:58 | end=2026-12-07 16:23:58 | duration=0.165s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:23:58 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:23:58 | end=2026-12-07 16:23:58 | duration=0.008s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:23:58 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:23:58 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:23:58 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:23:58 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:23:58 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:23:58 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:23:58 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.381s
+2026-12-07 16:23:58 | INFO | ==============================================================================
+2026-12-07 16:24:05 | INFO | ==============================================================================
+2026-12-07 16:24:05 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:24:05 | INFO |   Run ID               : LOAD-20261207-3874BF
+2026-12-07 16:24:05 | INFO |   Transformation Run ID: TR-20261207-828A3C
+2026-12-07 16:24:05 | INFO |   Batch ID             : BATCH-20261207-5E1463
+2026-12-07 16:24:05 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:24:05 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-5E1463.db)
+2026-12-07 16:24:05 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:24:05 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:24:05 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:24:05 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:24:05 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:24:05 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:24:05 | end=2026-12-07 16:24:05 | duration=0.064s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:24:05 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:24:05 | end=2026-12-07 16:24:05 | duration=0.083s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:24:05 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:24:05 | end=2026-12-07 16:24:05 | duration=0.004s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:24:05 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:24:05 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:24:05 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:24:05 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:24:05 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:24:05 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:24:05 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.228s
+2026-12-07 16:24:05 | INFO | ==============================================================================
+2026-12-07 16:26:09 | INFO | ==============================================================================
+2026-12-07 16:26:09 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:26:09 | INFO |   Run ID               : LOAD-20261207-2BAC68
+2026-12-07 16:26:09 | INFO |   Transformation Run ID: TR-20261207-86A682
+2026-12-07 16:26:09 | INFO |   Batch ID             : BATCH-20261207-EE4117
+2026-12-07 16:26:09 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:26:09 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-EE4117.db)
+2026-12-07 16:26:09 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:26:09 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:26:09 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:26:09 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:26:09 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:26:09 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:26:08 | end=2026-12-07 16:26:09 | duration=0.058s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:26:09 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:26:09 | end=2026-12-07 16:26:09 | duration=0.077s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:26:09 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:26:09 | end=2026-12-07 16:26:09 | duration=0.003s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:26:09 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:26:09 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:26:09 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:26:09 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:26:09 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:26:09 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:26:09 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.234s
+2026-12-07 16:26:09 | INFO | ==============================================================================
+2026-12-07 16:32:54 | INFO | ==============================================================================
+2026-12-07 16:32:54 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:32:54 | INFO |   Run ID               : LOAD-20261207-39919C
+2026-12-07 16:32:54 | INFO |   Transformation Run ID: TR-20261207-D23AD3
+2026-12-07 16:32:54 | INFO |   Batch ID             : BATCH-20261207-78319D
+2026-12-07 16:32:54 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:32:54 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-78319D.db)
+2026-12-07 16:32:54 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:32:54 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:32:54 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:32:54 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:32:54 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:32:54 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:32:53 | end=2026-12-07 16:32:53 | duration=0.106s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:32:54 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:32:53 | end=2026-12-07 16:32:54 | duration=0.108s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:32:54 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:32:54 | end=2026-12-07 16:32:54 | duration=0.003s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:32:54 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:32:54 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:32:54 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:32:54 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:32:54 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:32:54 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:32:54 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.315s
+2026-12-07 16:32:54 | INFO | ==============================================================================
+2026-12-07 16:35:13 | INFO | ==============================================================================
+2026-12-07 16:35:13 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:35:13 | INFO |   Run ID               : LOAD-20261207-BC132C
+2026-12-07 16:35:13 | INFO |   Transformation Run ID: TR-20261207-AA25D3
+2026-12-07 16:35:13 | INFO |   Batch ID             : BATCH-20261207-2CF0E5
+2026-12-07 16:35:13 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:35:13 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-2CF0E5.db)
+2026-12-07 16:35:13 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:35:13 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:35:13 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:35:13 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:35:13 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:35:13 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:35:13 | end=2026-12-07 16:35:13 | duration=0.082s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:35:13 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:35:13 | end=2026-12-07 16:35:13 | duration=0.139s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:35:13 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:35:13 | end=2026-12-07 16:35:13 | duration=0.010s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:35:13 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:35:13 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:35:13 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:35:13 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:35:13 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:35:13 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:35:13 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.343s
+2026-12-07 16:35:13 | INFO | ==============================================================================
+2026-12-07 16:37:38 | INFO | ==============================================================================
+2026-12-07 16:37:38 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:37:38 | INFO |   Run ID               : LOAD-20261207-D76D93
+2026-12-07 16:37:38 | INFO |   Transformation Run ID: TR-20261207-608EEA
+2026-12-07 16:37:38 | INFO |   Batch ID             : BATCH-20261207-A1DE26
+2026-12-07 16:37:38 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:37:38 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-A1DE26.db)
+2026-12-07 16:37:38 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:37:38 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:37:38 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:37:38 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:37:38 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:37:38 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:37:38 | end=2026-12-07 16:37:38 | duration=0.057s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:37:38 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:37:38 | end=2026-12-07 16:37:38 | duration=0.086s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:37:38 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:37:38 | end=2026-12-07 16:37:38 | duration=0.006s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:37:38 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:37:38 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:37:38 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:37:38 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:37:38 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:37:38 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:37:38 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.223s
+2026-12-07 16:37:38 | INFO | ==============================================================================
+2026-12-07 16:41:06 | INFO | ==============================================================================
+2026-12-07 16:41:06 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:41:06 | INFO |   Run ID               : LOAD-20261207-25209D
+2026-12-07 16:41:06 | INFO |   Transformation Run ID: TR-20261207-AAD9CA
+2026-12-07 16:41:06 | INFO |   Batch ID             : BATCH-20261207-DEDE7C
+2026-12-07 16:41:06 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:41:06 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-DEDE7C.db)
+2026-12-07 16:41:06 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:41:06 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:41:06 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:41:06 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:41:06 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:41:06 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:41:06 | end=2026-12-07 16:41:06 | duration=0.085s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:41:06 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:41:06 | end=2026-12-07 16:41:06 | duration=0.128s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:41:06 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:41:06 | end=2026-12-07 16:41:06 | duration=0.007s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:41:06 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:41:06 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:41:06 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:41:06 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:41:06 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:41:06 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:41:06 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.331s
+2026-12-07 16:41:06 | INFO | ==============================================================================
+2026-12-07 16:44:56 | INFO | ==============================================================================
+2026-12-07 16:44:56 | INFO | PAINTELLIGENT STAGE 3: DATA LOAD REPORT
+2026-12-07 16:44:56 | INFO |   Run ID               : LOAD-20261207-D9090B
+2026-12-07 16:44:56 | INFO |   Transformation Run ID: TR-20261207-E1FB87
+2026-12-07 16:44:56 | INFO |   Batch ID             : BATCH-20261207-41BDCD
+2026-12-07 16:44:56 | INFO |   Batch Window         : 2025-01-01 to 2025-12-31
+2026-12-07 16:44:56 | INFO |   Target Database      : paintelligent.db (Backup: paintelligent_BATCH-20261207-41BDCD.db)
+2026-12-07 16:44:56 | INFO |   Code & Retention     : v1.4.0 | Operational=30d | Audit=365d
+2026-12-07 16:44:56 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:44:56 | INFO | PRE-LOAD CHECKS (PASS) : Target connection=PASS | Schema match=PASS | Handover status=PASS | Handover record count=PASS | Storage space availability=PASS | Duplicate batch check=PASS
+2026-12-07 16:44:56 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:44:56 | INFO | TABLE LOAD METRICS:
+2026-12-07 16:44:56 | INFO |   product_table        | type=INCREMENTAL | start=2026-12-07 16:44:56 | end=2026-12-07 16:44:56 | duration=0.053s | received=579 | inserted=0 | updated=579 | rejected=0 | status=SUCCESS
+2026-12-07 16:44:56 | INFO |   sales_table          | type=INCREMENTAL | start=2026-12-07 16:44:56 | end=2026-12-07 16:44:56 | duration=0.084s | received=796 | inserted=796 | updated=0 | rejected=0 | status=SUCCESS
+2026-12-07 16:44:56 | INFO |   paint_analysis_table | type=INCREMENTAL | start=2026-12-07 16:44:56 | end=2026-12-07 16:44:56 | duration=0.005s | received=25 | inserted=0 | updated=25 | rejected=0 | status=SUCCESS
+2026-12-07 16:44:56 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:44:56 | INFO | POST-LOAD CHECKS (PASS): Record reconciliation=PASS | Target batch row count=PASS | Primary key uniqueness=PASS | Referential integrity=PASS | Required columns not null=PASS | Amount and quantity reconciliation=PASS | Optional attribute null rate check=PASS
+2026-12-07 16:44:56 | INFO |   Reconciled Totals    : sales.unit_sold: src=574,810.00 vs db=574,810.00; sales.quantity: src=2,051 vs db=2,051; product.estimated_price_php: src=373,611.54 vs db=373,611.54
+2026-12-07 16:44:56 | INFO |   Seasonal Sales       : Dry Season (368 rows): sales=273,670.00 (src=273,670.00), qty=974 | Rainy Season (428 rows): sales=301,140.00 (src=301,140.00), qty=1,077
+2026-12-07 16:44:56 | INFO |   Optional Null Rates  : category nulls=28/579 (4.84%), brand nulls=26/579 (4.49%)
+2026-12-07 16:44:56 | INFO | ------------------------------------------------------------------------------
+2026-12-07 16:44:56 | INFO | FINAL RESULT           : status=SUCCESS | decision=APPROVED | error=NULL | rejected_rows=0 | total_duration=0.218s
+2026-12-07 16:44:56 | INFO | ==============================================================================

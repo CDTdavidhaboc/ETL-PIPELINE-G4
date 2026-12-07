@@ -1,8 +1,8 @@
 {
-  "run_id": "EXT-20261129-F05069",
-  "batch_id": "BATCH-20261129-0B565C",
-  "start_timestamp": "2026-11-29T11:54:56+00:00",
-  "end_timestamp": "2026-11-29T11:54:59+00:00",
+  "run_id": "EXT-20261207-F82A43",
+  "batch_id": "BATCH-20261207-41BDCD",
+  "start_timestamp": "2026-12-07T08:44:52+00:00",
+  "end_timestamp": "2026-12-07T08:44:54+00:00",
   "status": "SUCCESS",
   "records_read": 1400,
   "records_extracted": 1400,
@@ -15,5 +15,5 @@
     "paint_analysis": "C:\\Users\\David Emanuel\\etl\\ETL-PIPELINE-G4\\extraction\\output\\paint_analysis_extracted.csv"
   },
   "errors": [],
-  "duration_seconds": 2.611
+  "duration_seconds": 1.814
 }

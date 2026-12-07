@@ -1777,3 +1777,653 @@ ValueError: The truth value of an array with more than one element is ambiguous.
 2026-11-29 19:55:01 | INFO |   Log retention policy: 30 days
 2026-11-29 19:55:01 | INFO |   Finished: 2026-11-29T11:55:01+00:00 (0.56 seconds)
 2026-11-29 19:55:01 | INFO | ============================================================
+2026-12-07 14:48:34 | INFO | ==============================================================================
+2026-12-07 14:48:34 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 14:48:34 | INFO | Run ID: TR-20261207-064DDB
+2026-12-07 14:48:34 | INFO | Batch ID: BATCH-20261207-777524
+2026-12-07 14:48:34 | INFO | Start Timestamp: 2026-12-07T06:48:34+00:00
+2026-12-07 14:48:34 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 14:48:34 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 14:48:34 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 14:48:34 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 14:48:34 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 14:48:34 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 14:48:34 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 14:48:34 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 14:48:34 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 14:48:34 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 14:48:34 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 14:48:34 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 14:48:34 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 14:48:34 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 14:48:34 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 14:48:34 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 14:48:34 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 14:48:34 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 14:48:34 | INFO | Dataset Summary:
+2026-12-07 14:48:34 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 14:48:34 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 14:48:34 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 14:48:34 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 14:48:34 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 14:48:34 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 14:48:34 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 14:48:34 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 14:48:34 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 14:48:34 | INFO | Rejection Rate: 0.000%
+2026-12-07 14:48:34 | INFO | Transformation Status: SUCCESS
+2026-12-07 14:48:34 | INFO | Summary:
+2026-12-07 14:48:34 | INFO |   Status: SUCCESS
+2026-12-07 14:48:34 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 14:48:34 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 14:48:34 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 14:48:34 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 14:48:34 | INFO |   Validation: All checks passed
+2026-12-07 14:48:34 | INFO |   Quarantined records: 0
+2026-12-07 14:48:34 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 14:48:34 | INFO |   Parent run: EXT-20261207-03911A
+2026-12-07 14:48:34 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 14:48:34 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 14:48:34 | INFO |   Log retention policy: 30 days
+2026-12-07 14:48:34 | INFO |   Finished: 2026-12-07T06:48:34+00:00 (0.45 seconds)
+2026-12-07 14:48:34 | INFO | ============================================================
+2026-12-07 14:49:40 | INFO | ==============================================================================
+2026-12-07 14:49:40 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 14:49:40 | INFO | Run ID: TR-20261207-10C7CC
+2026-12-07 14:49:40 | INFO | Batch ID: BATCH-20261207-B98E6F
+2026-12-07 14:49:40 | INFO | Start Timestamp: 2026-12-07T06:49:40+00:00
+2026-12-07 14:49:40 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 14:49:40 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 14:49:40 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 14:49:40 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 14:49:40 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 14:49:40 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 14:49:40 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 14:49:40 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 14:49:40 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 14:49:40 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 14:49:40 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 14:49:40 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 14:49:40 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 14:49:40 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 14:49:41 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 14:49:41 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 14:49:41 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 14:49:41 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 14:49:41 | INFO | Dataset Summary:
+2026-12-07 14:49:41 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 14:49:41 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 14:49:41 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 14:49:41 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 14:49:41 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 14:49:41 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 14:49:41 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 14:49:41 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 14:49:41 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 14:49:41 | INFO | Rejection Rate: 0.000%
+2026-12-07 14:49:41 | INFO | Transformation Status: SUCCESS
+2026-12-07 14:49:41 | INFO | Summary:
+2026-12-07 14:49:41 | INFO |   Status: SUCCESS
+2026-12-07 14:49:41 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 14:49:41 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 14:49:41 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 14:49:41 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 14:49:41 | INFO |   Validation: All checks passed
+2026-12-07 14:49:41 | INFO |   Quarantined records: 0
+2026-12-07 14:49:41 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 14:49:41 | INFO |   Parent run: EXT-20261207-054D0C
+2026-12-07 14:49:41 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 14:49:41 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 14:49:41 | INFO |   Log retention policy: 30 days
+2026-12-07 14:49:41 | INFO |   Finished: 2026-12-07T06:49:41+00:00 (0.90 seconds)
+2026-12-07 14:49:41 | INFO | ============================================================
+2026-12-07 15:14:52 | INFO | ==============================================================================
+2026-12-07 15:14:52 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 15:14:52 | INFO | Run ID: TR-20261207-77B946
+2026-12-07 15:14:52 | INFO | Batch ID: BATCH-20261207-6C944E
+2026-12-07 15:14:52 | INFO | Start Timestamp: 2026-12-07T07:14:52+00:00
+2026-12-07 15:14:52 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 15:14:52 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 15:14:52 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 15:14:52 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 15:14:52 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 15:14:52 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 15:14:52 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 15:14:52 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 15:14:52 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 15:14:52 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 15:14:52 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 15:14:52 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 15:14:52 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 15:14:52 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 15:14:52 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 15:14:52 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 15:14:52 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 15:14:52 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 15:14:52 | INFO | Dataset Summary:
+2026-12-07 15:14:52 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 15:14:52 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 15:14:52 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 15:14:52 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 15:14:52 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 15:14:52 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 15:14:52 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 15:14:52 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 15:14:52 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 15:14:52 | INFO | Rejection Rate: 0.000%
+2026-12-07 15:14:52 | INFO | Transformation Status: SUCCESS
+2026-12-07 15:14:52 | INFO | Summary:
+2026-12-07 15:14:52 | INFO |   Status: SUCCESS
+2026-12-07 15:14:52 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 15:14:52 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 15:14:52 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 15:14:52 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 15:14:52 | INFO |   Validation: All checks passed
+2026-12-07 15:14:52 | INFO |   Quarantined records: 0
+2026-12-07 15:14:52 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 15:14:52 | INFO |   Parent run: EXT-20261207-817DDC
+2026-12-07 15:14:52 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 15:14:52 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 15:14:52 | INFO |   Log retention policy: 30 days
+2026-12-07 15:14:52 | INFO |   Finished: 2026-12-07T07:14:52+00:00 (0.56 seconds)
+2026-12-07 15:14:52 | INFO | ============================================================
+2026-12-07 15:21:13 | INFO | ==============================================================================
+2026-12-07 15:21:13 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 15:21:13 | INFO | Run ID: TR-20261207-E874BC
+2026-12-07 15:21:13 | INFO | Batch ID: BATCH-20261207-E9C1A3
+2026-12-07 15:21:13 | INFO | Start Timestamp: 2026-12-07T07:21:13+00:00
+2026-12-07 15:21:13 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 15:21:13 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 15:21:13 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 15:21:13 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 15:21:13 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 15:21:13 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 15:21:13 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 15:21:13 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 15:21:13 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 15:21:13 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 15:21:13 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 15:21:13 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 15:21:13 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 15:21:13 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 15:21:13 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 15:21:13 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 15:21:13 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 15:21:13 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 15:21:13 | INFO | Dataset Summary:
+2026-12-07 15:21:13 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 15:21:13 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 15:21:13 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 15:21:13 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 15:21:13 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 15:21:13 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 15:21:13 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 15:21:13 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 15:21:13 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 15:21:13 | INFO | Rejection Rate: 0.000%
+2026-12-07 15:21:13 | INFO | Transformation Status: SUCCESS
+2026-12-07 15:21:13 | INFO | Summary:
+2026-12-07 15:21:13 | INFO |   Status: SUCCESS
+2026-12-07 15:21:13 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 15:21:13 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 15:21:13 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 15:21:13 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 15:21:13 | INFO |   Validation: All checks passed
+2026-12-07 15:21:13 | INFO |   Quarantined records: 0
+2026-12-07 15:21:13 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 15:21:13 | INFO |   Parent run: EXT-20261207-268E0B
+2026-12-07 15:21:13 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 15:21:13 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 15:21:13 | INFO |   Log retention policy: 30 days
+2026-12-07 15:21:13 | INFO |   Finished: 2026-12-07T07:21:13+00:00 (0.47 seconds)
+2026-12-07 15:21:13 | INFO | ============================================================
+2026-12-07 16:16:01 | INFO | ==============================================================================
+2026-12-07 16:16:01 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:16:01 | INFO | Run ID: TR-20261207-384765
+2026-12-07 16:16:01 | INFO | Batch ID: BATCH-20261207-D19907
+2026-12-07 16:16:01 | INFO | Start Timestamp: 2026-12-07T08:16:01+00:00
+2026-12-07 16:16:01 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:16:01 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:16:01 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:16:02 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:16:02 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:16:02 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:16:02 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:16:02 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:16:02 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:16:02 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:16:02 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:16:02 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:16:02 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:16:02 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:16:02 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:16:02 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:16:02 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:16:02 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:16:02 | INFO | Dataset Summary:
+2026-12-07 16:16:02 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:16:02 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:16:02 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:16:02 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:16:02 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:16:02 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:16:02 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:16:02 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:16:02 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:16:02 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:16:02 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:16:02 | INFO | Summary:
+2026-12-07 16:16:02 | INFO |   Status: SUCCESS
+2026-12-07 16:16:02 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:16:02 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:16:02 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:16:02 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:16:02 | INFO |   Validation: All checks passed
+2026-12-07 16:16:02 | INFO |   Quarantined records: 0
+2026-12-07 16:16:02 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:16:02 | INFO |   Parent run: EXT-20261207-49D195
+2026-12-07 16:16:02 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:16:02 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:16:02 | INFO |   Log retention policy: 30 days
+2026-12-07 16:16:02 | INFO |   Finished: 2026-12-07T08:16:02+00:00 (0.77 seconds)
+2026-12-07 16:16:02 | INFO | ============================================================
+2026-12-07 16:23:56 | INFO | ==============================================================================
+2026-12-07 16:23:56 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:23:56 | INFO | Run ID: TR-20261207-67301A
+2026-12-07 16:23:56 | INFO | Batch ID: BATCH-20261207-C32404
+2026-12-07 16:23:56 | INFO | Start Timestamp: 2026-12-07T08:23:56+00:00
+2026-12-07 16:23:56 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:23:56 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:23:56 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:23:56 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:23:56 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:23:56 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:23:56 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:23:56 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:23:56 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:23:56 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:23:56 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:23:57 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:23:57 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:23:57 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:23:57 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:23:57 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:23:57 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:23:57 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:23:57 | INFO | Dataset Summary:
+2026-12-07 16:23:57 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:23:57 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:23:57 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:23:57 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:23:57 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:23:57 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:23:57 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:23:57 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:23:57 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:23:57 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:23:57 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:23:57 | INFO | Summary:
+2026-12-07 16:23:57 | INFO |   Status: SUCCESS
+2026-12-07 16:23:57 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:23:57 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:23:57 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:23:57 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:23:57 | INFO |   Validation: All checks passed
+2026-12-07 16:23:57 | INFO |   Quarantined records: 0
+2026-12-07 16:23:57 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:23:57 | INFO |   Parent run: EXT-20261207-101B06
+2026-12-07 16:23:57 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:23:57 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:23:57 | INFO |   Log retention policy: 30 days
+2026-12-07 16:23:57 | INFO |   Finished: 2026-12-07T08:23:57+00:00 (0.53 seconds)
+2026-12-07 16:23:57 | INFO | ============================================================
+2026-12-07 16:24:03 | INFO | ==============================================================================
+2026-12-07 16:24:03 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:24:03 | INFO | Run ID: TR-20261207-828A3C
+2026-12-07 16:24:03 | INFO | Batch ID: BATCH-20261207-5E1463
+2026-12-07 16:24:03 | INFO | Start Timestamp: 2026-12-07T08:24:03+00:00
+2026-12-07 16:24:03 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:24:03 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:24:03 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:24:03 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:24:03 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:24:03 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:24:03 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:24:03 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:24:03 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:24:03 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:24:03 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:24:03 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:24:03 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:24:03 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:24:03 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:24:03 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:24:03 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:24:03 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:24:03 | INFO | Dataset Summary:
+2026-12-07 16:24:03 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:24:03 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:24:03 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:24:03 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:24:03 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:24:03 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:24:03 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:24:03 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:24:03 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:24:03 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:24:03 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:24:03 | INFO | Summary:
+2026-12-07 16:24:03 | INFO |   Status: SUCCESS
+2026-12-07 16:24:03 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:24:03 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:24:03 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:24:03 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:24:03 | INFO |   Validation: All checks passed
+2026-12-07 16:24:03 | INFO |   Quarantined records: 0
+2026-12-07 16:24:03 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:24:03 | INFO |   Parent run: EXT-20261207-FE27AE
+2026-12-07 16:24:03 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:24:03 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:24:03 | INFO |   Log retention policy: 30 days
+2026-12-07 16:24:03 | INFO |   Finished: 2026-12-07T08:24:03+00:00 (0.61 seconds)
+2026-12-07 16:24:03 | INFO | ============================================================
+2026-12-07 16:26:07 | INFO | ==============================================================================
+2026-12-07 16:26:07 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:26:07 | INFO | Run ID: TR-20261207-86A682
+2026-12-07 16:26:07 | INFO | Batch ID: BATCH-20261207-EE4117
+2026-12-07 16:26:07 | INFO | Start Timestamp: 2026-12-07T08:26:07+00:00
+2026-12-07 16:26:07 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:26:07 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:26:07 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:26:07 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:26:07 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:26:07 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:26:07 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:26:07 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:26:07 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:26:07 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:26:07 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:26:07 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:26:07 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:26:07 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:26:07 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:26:07 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:26:08 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:26:08 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:26:08 | INFO | Dataset Summary:
+2026-12-07 16:26:08 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:26:08 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:26:08 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:26:08 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:26:08 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:26:08 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:26:08 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:26:08 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:26:08 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:26:08 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:26:08 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:26:08 | INFO | Summary:
+2026-12-07 16:26:08 | INFO |   Status: SUCCESS
+2026-12-07 16:26:08 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:26:08 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:26:08 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:26:08 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:26:08 | INFO |   Validation: All checks passed
+2026-12-07 16:26:08 | INFO |   Quarantined records: 0
+2026-12-07 16:26:08 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:26:08 | INFO |   Parent run: EXT-20261207-4C2800
+2026-12-07 16:26:08 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:26:08 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:26:08 | INFO |   Log retention policy: 30 days
+2026-12-07 16:26:08 | INFO |   Finished: 2026-12-07T08:26:08+00:00 (0.55 seconds)
+2026-12-07 16:26:08 | INFO | ============================================================
+2026-12-07 16:32:52 | INFO | ==============================================================================
+2026-12-07 16:32:52 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:32:52 | INFO | Run ID: TR-20261207-D23AD3
+2026-12-07 16:32:52 | INFO | Batch ID: BATCH-20261207-78319D
+2026-12-07 16:32:52 | INFO | Start Timestamp: 2026-12-07T08:32:52+00:00
+2026-12-07 16:32:52 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:32:52 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:32:52 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:32:52 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:32:52 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:32:52 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:32:52 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:32:52 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:32:52 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:32:52 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:32:52 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:32:52 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:32:52 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:32:52 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:32:52 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:32:52 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:32:52 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:32:52 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:32:52 | INFO | Dataset Summary:
+2026-12-07 16:32:52 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:32:52 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:32:52 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:32:52 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:32:52 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:32:52 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:32:52 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:32:52 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:32:52 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:32:52 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:32:52 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:32:52 | INFO | Summary:
+2026-12-07 16:32:52 | INFO |   Status: SUCCESS
+2026-12-07 16:32:52 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:32:52 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:32:52 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:32:52 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:32:52 | INFO |   Validation: All checks passed
+2026-12-07 16:32:52 | INFO |   Quarantined records: 0
+2026-12-07 16:32:52 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:32:52 | INFO |   Parent run: EXT-20261207-302719
+2026-12-07 16:32:52 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:32:52 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:32:52 | INFO |   Log retention policy: 30 days
+2026-12-07 16:32:52 | INFO |   Finished: 2026-12-07T08:32:52+00:00 (0.50 seconds)
+2026-12-07 16:32:52 | INFO | ============================================================
+2026-12-07 16:35:12 | INFO | ==============================================================================
+2026-12-07 16:35:12 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:35:12 | INFO | Run ID: TR-20261207-AA25D3
+2026-12-07 16:35:12 | INFO | Batch ID: BATCH-20261207-2CF0E5
+2026-12-07 16:35:12 | INFO | Start Timestamp: 2026-12-07T08:35:12+00:00
+2026-12-07 16:35:12 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:35:12 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:35:12 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:35:12 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:35:12 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:35:12 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:35:12 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:35:12 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:35:12 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:35:12 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:35:12 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:35:12 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:35:12 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:35:12 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:35:12 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:35:12 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:35:12 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:35:12 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:35:12 | INFO | Dataset Summary:
+2026-12-07 16:35:12 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:35:12 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:35:12 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:35:12 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:35:12 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:35:12 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:35:12 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:35:12 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:35:12 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:35:12 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:35:12 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:35:12 | INFO | Summary:
+2026-12-07 16:35:12 | INFO |   Status: SUCCESS
+2026-12-07 16:35:12 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:35:12 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:35:12 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:35:12 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:35:12 | INFO |   Validation: All checks passed
+2026-12-07 16:35:12 | INFO |   Quarantined records: 0
+2026-12-07 16:35:12 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:35:12 | INFO |   Parent run: EXT-20261207-98ECA2
+2026-12-07 16:35:12 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:35:12 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:35:12 | INFO |   Log retention policy: 30 days
+2026-12-07 16:35:12 | INFO |   Finished: 2026-12-07T08:35:12+00:00 (0.52 seconds)
+2026-12-07 16:35:12 | INFO | ============================================================
+2026-12-07 16:37:36 | INFO | ==============================================================================
+2026-12-07 16:37:36 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:37:36 | INFO | Run ID: TR-20261207-608EEA
+2026-12-07 16:37:36 | INFO | Batch ID: BATCH-20261207-A1DE26
+2026-12-07 16:37:36 | INFO | Start Timestamp: 2026-12-07T08:37:36+00:00
+2026-12-07 16:37:36 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:37:36 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:37:36 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:37:36 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:37:36 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:37:36 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:37:36 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:37:36 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:37:36 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:37:36 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:37:36 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:37:37 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:37:37 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:37:37 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:37:37 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:37:37 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:37:37 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:37:37 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:37:37 | INFO | Dataset Summary:
+2026-12-07 16:37:37 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:37:37 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:37:37 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:37:37 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:37:37 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:37:37 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:37:37 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:37:37 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:37:37 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:37:37 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:37:37 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:37:37 | INFO | Summary:
+2026-12-07 16:37:37 | INFO |   Status: SUCCESS
+2026-12-07 16:37:37 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:37:37 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:37:37 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:37:37 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:37:37 | INFO |   Validation: All checks passed
+2026-12-07 16:37:37 | INFO |   Quarantined records: 0
+2026-12-07 16:37:37 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:37:37 | INFO |   Parent run: EXT-20261207-C51DAD
+2026-12-07 16:37:37 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:37:37 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:37:37 | INFO |   Log retention policy: 30 days
+2026-12-07 16:37:37 | INFO |   Finished: 2026-12-07T08:37:37+00:00 (0.68 seconds)
+2026-12-07 16:37:37 | INFO | ============================================================
+2026-12-07 16:41:04 | INFO | ==============================================================================
+2026-12-07 16:41:04 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:41:04 | INFO | Run ID: TR-20261207-AAD9CA
+2026-12-07 16:41:04 | INFO | Batch ID: BATCH-20261207-DEDE7C
+2026-12-07 16:41:04 | INFO | Start Timestamp: 2026-12-07T08:41:04+00:00
+2026-12-07 16:41:04 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:41:04 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:41:04 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:41:04 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:41:04 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:41:04 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:41:04 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:41:04 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:41:04 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:41:04 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:41:05 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:41:05 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:41:05 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:41:05 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:41:05 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:41:05 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:41:05 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:41:05 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:41:05 | INFO | Dataset Summary:
+2026-12-07 16:41:05 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:41:05 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:41:05 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:41:05 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:41:05 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:41:05 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:41:05 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:41:05 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:41:05 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:41:05 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:41:05 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:41:05 | INFO | Summary:
+2026-12-07 16:41:05 | INFO |   Status: SUCCESS
+2026-12-07 16:41:05 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:41:05 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:41:05 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:41:05 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:41:05 | INFO |   Validation: All checks passed
+2026-12-07 16:41:05 | INFO |   Quarantined records: 0
+2026-12-07 16:41:05 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:41:05 | INFO |   Parent run: EXT-20261207-5A3D78
+2026-12-07 16:41:05 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:41:05 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:41:05 | INFO |   Log retention policy: 30 days
+2026-12-07 16:41:05 | INFO |   Finished: 2026-12-07T08:41:05+00:00 (0.48 seconds)
+2026-12-07 16:41:05 | INFO | ============================================================
+2026-12-07 16:44:55 | INFO | ==============================================================================
+2026-12-07 16:44:55 | INFO | PAINTELLIGENT TRANSFORMATION REPORT
+2026-12-07 16:44:55 | INFO | Run ID: TR-20261207-E1FB87
+2026-12-07 16:44:55 | INFO | Batch ID: BATCH-20261207-41BDCD
+2026-12-07 16:44:55 | INFO | Start Timestamp: 2026-12-07T08:44:55+00:00
+2026-12-07 16:44:55 | INFO | Code Version: 1.4.0 | Rules Version: 1.4.0
+2026-12-07 16:44:55 | INFO | Extracted DataFrames received: products=579, sales=796, paint_analysis=25
+2026-12-07 16:44:55 | INFO | Source profile | dataset=products | rows=579 | columns=6 | headers=['Product', 'Unit Purchase Price', 'Est. Price (PHP)', 'Stocks', 'Category', 'Brand']
+2026-12-07 16:44:55 | INFO | Source profile | dataset=products | blank_or_missing_by_column={"Category": 28, "Brand": 26}
+2026-12-07 16:44:55 | INFO | Source profile | dataset=sales | rows=796 | columns=7 | headers=['Date', 'Brand', 'Product', 'Category', 'Total Sales (PHP)', 'Units Sold', 'Season']
+2026-12-07 16:44:55 | INFO | Source profile | dataset=sales | blank_or_missing_by_column={}
+2026-12-07 16:44:55 | INFO | Source profile | dataset=paint_analysis | rows=25 | columns=4 | headers=['color_hex', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:44:55 | INFO | Source profile | dataset=paint_analysis | blank_or_missing_by_column={}
+2026-12-07 16:44:55 | INFO | Flexible header mapping: {"product": "product_name", "unit_purchase_price": "unit_purchase_price", "stocks": "stocks", "category": "category", "brand": "brand", "est_price_php": "estimated_price_php"}
+2026-12-07 16:44:55 | INFO | Flexible header mapping: {"date": "sales_date", "brand": "brand", "product": "product", "category": "category", "units_sold": "quantity", "season": "season", "total_sales_php": "unit_sold"}
+2026-12-07 16:44:55 | INFO | Flexible header mapping: {"color_hex": "color", "rgb": "rgb", "paint_components": "paint_components", "analysis_date": "analysis_date"}
+2026-12-07 16:44:55 | INFO | Source profile | dataset=products_transformed | rows=579 | columns=7 | headers=['product_id', 'product_name', 'unit_purchase_price', 'estimated_price_php', 'stocks', 'category', 'brand']
+2026-12-07 16:44:55 | INFO | Source profile | dataset=products_transformed | blank_or_missing_by_column={"category": 28, "brand": 26}
+2026-12-07 16:44:55 | INFO | Source profile | dataset=sales_transformed | rows=796 | columns=8 | headers=['sales_id', 'brand', 'product', 'category', 'sales_date', 'quantity', 'unit_sold', 'season']
+2026-12-07 16:44:55 | INFO | Source profile | dataset=sales_transformed | blank_or_missing_by_column={}
+2026-12-07 16:44:55 | INFO | Source profile | dataset=paint_analysis_transformed | rows=25 | columns=5 | headers=['id', 'color', 'rgb', 'paint_components', 'analysis_date']
+2026-12-07 16:44:55 | INFO | Source profile | dataset=paint_analysis_transformed | blank_or_missing_by_column={"id": 25}
+2026-12-07 16:44:55 | INFO | Transformation operations applied: canonical header mapping; text trimming; decimal conversion for prices/sales amounts; integer conversion for sales quantity; permissive stock cleaning (numeric stock values become integers, other nonblank values are preserved); date standardization; normalized product-reference matching; RGB and JSON-like component validation; generated Product/Sales IDs; rejected records written to quarantine.
+2026-12-07 16:44:55 | INFO | Dataset Summary:
+2026-12-07 16:44:55 | INFO |   products | read=579 | output=579 | modified=98 | rejected=0
+2026-12-07 16:44:55 | INFO |   products rules applied: C-01, C-02, C-03
+2026-12-07 16:44:55 | INFO |   sales | read=796 | output=796 | modified=796 | rejected=0
+2026-12-07 16:44:55 | INFO |   sales rules applied: C-01, C-02, C-03, C-05, C-06
+2026-12-07 16:44:55 | INFO |   paint_analysis | read=25 | output=25 | modified=25 | rejected=0
+2026-12-07 16:44:55 | INFO |   paint_analysis rules applied: C-01, C-04, C-06, C-07, C-08
+2026-12-07 16:44:55 | INFO | Validation Results: {"products.schema": "PASS", "products.record_reconciliation": "PASS", "sales.schema": "PASS", "sales.record_reconciliation": "PASS", "paint_analysis.schema": "PASS", "paint_analysis.record_reconciliation": "PASS", "products.generated_ids": "PASS", "sales.generated_ids": "PASS", "rejection_rate": "PASS"}
+2026-12-07 16:44:55 | INFO | Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+2026-12-07 16:44:55 | INFO | Rejection breakdown: no records quarantined
+2026-12-07 16:44:55 | INFO | Rejection Rate: 0.000%
+2026-12-07 16:44:55 | INFO | Transformation Status: SUCCESS
+2026-12-07 16:44:55 | INFO | Summary:
+2026-12-07 16:44:55 | INFO |   Status: SUCCESS
+2026-12-07 16:44:55 | INFO |   Records: read=1400, output=1400, modified=919, rejected=0
+2026-12-07 16:44:55 | INFO |   products: read=579, output=579, modified=98, rejected=0
+2026-12-07 16:44:55 | INFO |   sales: read=796, output=796, modified=796, rejected=0
+2026-12-07 16:44:55 | INFO |   paint_analysis: read=25, output=25, modified=25, rejected=0
+2026-12-07 16:44:55 | INFO |   Validation: All checks passed
+2026-12-07 16:44:55 | INFO |   Quarantined records: 0
+2026-12-07 16:44:55 | INFO |   Quarantine file: C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv
+2026-12-07 16:44:55 | INFO |   Parent run: EXT-20261207-F82A43
+2026-12-07 16:44:55 | INFO |   Batch window: 2025-01-01 to 2025-12-31
+2026-12-07 16:44:55 | INFO |   Code/rules version: 1.4.0/1.4.0
+2026-12-07 16:44:55 | INFO |   Log retention policy: 30 days
+2026-12-07 16:44:55 | INFO |   Finished: 2026-12-07T08:44:55+00:00 (0.45 seconds)
+2026-12-07 16:44:55 | INFO | ============================================================

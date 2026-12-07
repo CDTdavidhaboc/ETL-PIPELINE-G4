@@ -9,11 +9,10 @@ Expected project layout:
     ETL-PIPELINE-G4/
         logs/
         pipeline/
+            extraction.py
+            transformation.py
+            load.py
             CSV/
-                csv_extraction.py
-                transformation.py
-            .../
-                analysis_extraction.py
         transformation/
             output/
 
@@ -881,6 +880,14 @@ def transform_paint_analysis(
 def run_transformation() -> int:
     run_id = make_run_id()
     batch_id = f"BATCH-{datetime.now().strftime('%Y%m%d')}-{uuid.uuid4().hex[:6].upper()}"
+    if EXTRACTION_METADATA_FILE.exists():
+        try:
+            with open(EXTRACTION_METADATA_FILE, "r", encoding="utf-8") as fh:
+                ext_meta = json.load(fh)
+            if ext_meta.get("batch_id"):
+                batch_id = str(ext_meta["batch_id"])
+        except Exception:
+            pass
     start_clock = time.perf_counter()
     start_ts = timestamp()
 
@@ -1065,11 +1072,21 @@ def run_transformation() -> int:
     total_rejected = sum(item["records_rejected"] for item in datasets.values())
     total_modified = sum(item["records_modified"] for item in datasets.values())
 
+    batch_window = "Full available source data"
+    try:
+        sales_out_path = OUTPUT_DIR / "sales_transformed.csv"
+        if sales_out_path.exists():
+            s_out = pd.read_csv(sales_out_path, encoding="utf-8-sig")
+            if "sales_date" in s_out.columns and not s_out["sales_date"].dropna().empty:
+                batch_window = f"{s_out['sales_date'].dropna().min()} to {s_out['sales_date'].dropna().max()}"
+    except Exception:
+        pass
+
     metadata = {
         "run_id": run_id,
         "parent_run_id": parent_run_id,
         "batch_id": batch_id,
-        "batch_window": "Full available source data",
+        "batch_window": batch_window,
         "table_name": ["products", "sales", "paint_analysis"],
         "start_timestamp": start_ts,
         "end_timestamp": end_ts,

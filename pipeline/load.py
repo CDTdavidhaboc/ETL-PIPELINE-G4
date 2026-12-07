@@ -24,9 +24,11 @@ import csv
 import hashlib
 import json
 import logging
+import os
 import re
 import shutil
 import sqlite3
+import subprocess
 import time
 import uuid
 from datetime import datetime, timezone
@@ -179,6 +181,15 @@ def read_transformation_handover() -> dict[str, Any]:
                             "sales_table": dm.get("sales", {}).get("records_output", 0),
                             "paint_analysis_table": dm.get("paint_analysis", {}).get("records_output", 0),
                         }
+                    if not data.get("batch_window") or data.get("batch_window") == "Full available source data":
+                        try:
+                            sales_file = INPUT_FILES["sales_table"]
+                            if sales_file.exists():
+                                s_df = pd.read_csv(sales_file, encoding="utf-8-sig")
+                                if "sales_date" in s_df.columns and not s_df["sales_date"].dropna().empty:
+                                    data["batch_window"] = f"{s_df['sales_date'].dropna().min()} to {s_df['sales_date'].dropna().max()}"
+                        except Exception:
+                            pass
                     return data
         except Exception as exc:
             logger.warning("Could not read handover_metadata.json: %s", exc)
@@ -812,8 +823,19 @@ def load_sales_table(
     updated = 0
     rejected = 0
 
-    # Idempotency: remove any existing records from the same batch_id before inserting
-    conn.execute("DELETE FROM sales_table WHERE batch_id = ?;", (batch_id,))
+    # Idempotency: remove any existing records from the same batch_id OR
+    # overlapping sales_date window so full-pipeline reruns with a new batch_id
+    # never duplicate sales rows or inflate totals.
+    valid_dates = df["sales_date"].dropna().astype(str).str.strip()
+    valid_dates = valid_dates[valid_dates != ""]
+    if not valid_dates.empty:
+        min_date, max_date = valid_dates.min(), valid_dates.max()
+        conn.execute(
+            "DELETE FROM sales_table WHERE batch_id = ? OR (sales_date >= ? AND sales_date <= ?);",
+            (batch_id, min_date, max_date),
+        )
+    else:
+        conn.execute("DELETE FROM sales_table WHERE batch_id = ?;", (batch_id,))
 
     # Build lookup map from product_name -> product_key
     cur = conn.execute("SELECT product_name, MIN(product_key) FROM product_table GROUP BY product_name;")
@@ -1546,6 +1568,18 @@ def run_load() -> int:
     if error_message:
         logger.error("  Error Details        : %s", error_message)
     logger.info("=" * 78)
+
+    if overall_status in {"SUCCESS", "WARNING"} and os.environ.get("PAINTELLIGENT_SKIP_DASHBOARD") != "1":
+        dashboard_script = PROJECT_ROOT / "dashboard" / "build_dashboard.py"
+        if dashboard_script.exists():
+            try:
+                subprocess.run(
+                    [sys.executable, str(dashboard_script)],
+                    cwd=str(PROJECT_ROOT),
+                    check=False,
+                )
+            except Exception as dash_exc:
+                logger.warning("Could not auto-launch dashboard: %s", dash_exc)
 
     return 0 if overall_status in {"SUCCESS", "WARNING"} else 1
 

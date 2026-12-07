@@ -1,7 +1,7 @@
 """
 Paintelligent ETL - Stage 1: Unified Data Extraction & Quarantine
 
-Combines CSV extraction (`products.csv`, `sales (1).csv`) and Supabase
+Combines CSV extraction (`All Products - Cleaned.csv`, `GPC_Sales - make equal.csv`) and Supabase
 extraction (`paint_analysis_history`) into a single module, validates every
 extracted record, quarantines failed rows to `extraction/output/quarantine.csv`,
 writes validated handover files to `extraction/output/`, and logs structured

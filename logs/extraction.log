@@ -3693,3 +3693,913 @@ C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\pipeline\CSV\transformation.py:393: U
   Extraction Status: SUCCESS
   Duration        : 2.61s
 ======================================================================
+======================================================================
+[2026-12-07 14:48:30] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-03911A
+  Batch ID: BATCH-20261207-777524
+======================================================================
+
+======================================================================
+[2026-12-07 14:48:30] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-4B9455
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 14:48:30
+  Extraction End Timestamp   : 2026-12-07 14:48:30
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.116s
+======================================================================
+
+
+======================================================================
+[2026-12-07 14:48:30] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-5245A2
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 14:48:30
+  Extraction End Timestamp   : 2026-12-07 14:48:30
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.107s
+======================================================================
+
+
+======================================================================
+[2026-12-07 14:48:33] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-0CDCF8
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 14:48:30
+  Extraction End Timestamp   : 2026-12-07 14:48:33
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.480s
+======================================================================
+
+======================================================================
+[2026-12-07 14:48:33] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-03911A
+  Batch ID        : BATCH-20261207-777524
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 2.74s
+======================================================================
+======================================================================
+[2026-12-07 14:49:35] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-054D0C
+  Batch ID: BATCH-20261207-B98E6F
+======================================================================
+
+======================================================================
+[2026-12-07 14:49:35] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-F74257
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 14:49:35
+  Extraction End Timestamp   : 2026-12-07 14:49:35
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.060s
+======================================================================
+
+
+======================================================================
+[2026-12-07 14:49:35] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-A8622E
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 14:49:35
+  Extraction End Timestamp   : 2026-12-07 14:49:35
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.215s
+======================================================================
+
+
+======================================================================
+[2026-12-07 14:49:38] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-37867E
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 14:49:35
+  Extraction End Timestamp   : 2026-12-07 14:49:38
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.600s
+======================================================================
+
+======================================================================
+[2026-12-07 14:49:38] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-054D0C
+  Batch ID        : BATCH-20261207-B98E6F
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 2.93s
+======================================================================
+======================================================================
+[2026-12-07 15:14:47] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-817DDC
+  Batch ID: BATCH-20261207-6C944E
+======================================================================
+
+======================================================================
+[2026-12-07 15:14:47] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-56CE2F
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 15:14:47
+  Extraction End Timestamp   : 2026-12-07 15:14:47
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.055s
+======================================================================
+
+
+======================================================================
+[2026-12-07 15:14:48] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-DBE3B5
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 15:14:47
+  Extraction End Timestamp   : 2026-12-07 15:14:48
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.253s
+======================================================================
+
+
+======================================================================
+[2026-12-07 15:14:50] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-9E3479
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 15:14:48
+  Extraction End Timestamp   : 2026-12-07 15:14:50
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.893s
+======================================================================
+
+======================================================================
+[2026-12-07 15:14:50] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-817DDC
+  Batch ID        : BATCH-20261207-6C944E
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 3.23s
+======================================================================
+======================================================================
+[2026-12-07 15:21:09] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-268E0B
+  Batch ID: BATCH-20261207-E9C1A3
+======================================================================
+
+======================================================================
+[2026-12-07 15:21:09] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-0D803A
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 15:21:09
+  Extraction End Timestamp   : 2026-12-07 15:21:09
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.055s
+======================================================================
+
+
+======================================================================
+[2026-12-07 15:21:09] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-746CE6
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 15:21:09
+  Extraction End Timestamp   : 2026-12-07 15:21:09
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.170s
+======================================================================
+
+
+======================================================================
+[2026-12-07 15:21:12] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-32AE45
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 15:21:09
+  Extraction End Timestamp   : 2026-12-07 15:21:12
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.523s
+======================================================================
+
+======================================================================
+[2026-12-07 15:21:12] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-268E0B
+  Batch ID        : BATCH-20261207-E9C1A3
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 2.78s
+======================================================================
+======================================================================
+[2026-12-07 16:15:57] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-49D195
+  Batch ID: BATCH-20261207-D19907
+======================================================================
+
+======================================================================
+[2026-12-07 16:15:57] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-44EBB1
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:15:57
+  Extraction End Timestamp   : 2026-12-07 16:15:57
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.147s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:15:57] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-909C4E
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:15:57
+  Extraction End Timestamp   : 2026-12-07 16:15:57
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.129s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:16:00] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-2646C6
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:15:57
+  Extraction End Timestamp   : 2026-12-07 16:16:00
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.807s
+======================================================================
+
+======================================================================
+[2026-12-07 16:16:00] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-49D195
+  Batch ID        : BATCH-20261207-D19907
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 3.14s
+======================================================================
+======================================================================
+[2026-12-07 16:23:53] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-101B06
+  Batch ID: BATCH-20261207-C32404
+======================================================================
+
+======================================================================
+[2026-12-07 16:23:53] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-1E3128
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:23:53
+  Extraction End Timestamp   : 2026-12-07 16:23:53
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.081s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:23:53] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-44E8EC
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:23:53
+  Extraction End Timestamp   : 2026-12-07 16:23:53
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.214s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:23:55] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-F52441
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:23:53
+  Extraction End Timestamp   : 2026-12-07 16:23:55
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.746s
+======================================================================
+
+======================================================================
+[2026-12-07 16:23:55] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-101B06
+  Batch ID        : BATCH-20261207-C32404
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 2.06s
+======================================================================
+======================================================================
+[2026-12-07 16:24:00] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-FE27AE
+  Batch ID: BATCH-20261207-5E1463
+======================================================================
+
+======================================================================
+[2026-12-07 16:24:00] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-38D53D
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:24:00
+  Extraction End Timestamp   : 2026-12-07 16:24:00
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.084s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:24:00] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-23926F
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:24:00
+  Extraction End Timestamp   : 2026-12-07 16:24:00
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.117s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:24:02] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-E26EC2
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:24:00
+  Extraction End Timestamp   : 2026-12-07 16:24:02
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.601s
+======================================================================
+
+======================================================================
+[2026-12-07 16:24:02] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-FE27AE
+  Batch ID        : BATCH-20261207-5E1463
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 1.83s
+======================================================================
+======================================================================
+[2026-12-07 16:26:04] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-4C2800
+  Batch ID: BATCH-20261207-EE4117
+======================================================================
+
+======================================================================
+[2026-12-07 16:26:04] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-ED50B3
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:26:04
+  Extraction End Timestamp   : 2026-12-07 16:26:04
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.056s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:26:04] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-AC331C
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:26:04
+  Extraction End Timestamp   : 2026-12-07 16:26:04
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.119s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:26:06] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-87E7E9
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:26:04
+  Extraction End Timestamp   : 2026-12-07 16:26:06
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.504s
+======================================================================
+
+======================================================================
+[2026-12-07 16:26:06] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-4C2800
+  Batch ID        : BATCH-20261207-EE4117
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 1.71s
+======================================================================
+======================================================================
+[2026-12-07 16:32:48] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-302719
+  Batch ID: BATCH-20261207-78319D
+======================================================================
+
+======================================================================
+[2026-12-07 16:32:48] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-9116B6
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:32:48
+  Extraction End Timestamp   : 2026-12-07 16:32:48
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.061s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:32:48] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-15D253
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:32:48
+  Extraction End Timestamp   : 2026-12-07 16:32:48
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.104s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:32:50] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-51F4FD
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:32:48
+  Extraction End Timestamp   : 2026-12-07 16:32:50
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 2.317s
+======================================================================
+
+======================================================================
+[2026-12-07 16:32:50] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-302719
+  Batch ID        : BATCH-20261207-78319D
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 2.52s
+======================================================================
+======================================================================
+[2026-12-07 16:35:08] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-98ECA2
+  Batch ID: BATCH-20261207-2CF0E5
+======================================================================
+
+======================================================================
+[2026-12-07 16:35:08] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-B1A8B3
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:35:08
+  Extraction End Timestamp   : 2026-12-07 16:35:08
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.132s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:35:08] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-AEC058
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:35:08
+  Extraction End Timestamp   : 2026-12-07 16:35:08
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.175s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:35:10] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-0CDB0C
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:35:08
+  Extraction End Timestamp   : 2026-12-07 16:35:10
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.751s
+======================================================================
+
+======================================================================
+[2026-12-07 16:35:10] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-98ECA2
+  Batch ID        : BATCH-20261207-2CF0E5
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 2.09s
+======================================================================
+======================================================================
+[2026-12-07 16:37:33] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-C51DAD
+  Batch ID: BATCH-20261207-A1DE26
+======================================================================
+
+======================================================================
+[2026-12-07 16:37:33] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-2274EC
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:37:33
+  Extraction End Timestamp   : 2026-12-07 16:37:33
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.056s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:37:33] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-FC275A
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:37:33
+  Extraction End Timestamp   : 2026-12-07 16:37:33
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.112s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:37:35] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-3A5A47
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:37:33
+  Extraction End Timestamp   : 2026-12-07 16:37:35
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.491s
+======================================================================
+
+======================================================================
+[2026-12-07 16:37:35] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-C51DAD
+  Batch ID        : BATCH-20261207-A1DE26
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 1.69s
+======================================================================
+======================================================================
+[2026-12-07 16:41:01] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-5A3D78
+  Batch ID: BATCH-20261207-DEDE7C
+======================================================================
+
+======================================================================
+[2026-12-07 16:41:02] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-FA2932
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:41:01
+  Extraction End Timestamp   : 2026-12-07 16:41:02
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.071s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:41:02] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-08B086
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:41:02
+  Extraction End Timestamp   : 2026-12-07 16:41:02
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.118s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:41:03] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-A8BD62
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:41:02
+  Extraction End Timestamp   : 2026-12-07 16:41:03
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.284s
+======================================================================
+
+======================================================================
+[2026-12-07 16:41:03] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-5A3D78
+  Batch ID        : BATCH-20261207-DEDE7C
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 1.50s
+======================================================================
+======================================================================
+[2026-12-07 16:44:52] STARTING STAGE 1: UNIFIED EXTRACTION & QUARANTINE
+  Run ID  : EXT-20261207-F82A43
+  Batch ID: BATCH-20261207-41BDCD
+======================================================================
+
+======================================================================
+[2026-12-07 16:44:52] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-E3BE1F
+  Table or File Name         : All Products - Cleaned.csv
+  Extraction Start Timestamp : 2026-12-07 16:44:52
+  Extraction End Timestamp   : 2026-12-07 16:44:52
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 579
+  Number of Records Extracted: 579
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.045s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:44:52] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-304063
+  Table or File Name         : GPC_Sales - make equal.csv
+  Extraction Start Timestamp : 2026-12-07 16:44:52
+  Extraction End Timestamp   : 2026-12-07 16:44:52
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 796
+  Number of Records Extracted: 796
+  Number of Records Rejected : 0
+  Extraction Window          : N/A for CSV files
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 0.095s
+======================================================================
+
+
+======================================================================
+[2026-12-07 16:44:54] EXTRACTION REPORT
+======================================================================
+  Pipeline Run ID            : RUN-20261207-1459BF
+  Table or File Name         : paint_analysis_history
+  Extraction Start Timestamp : 2026-12-07 16:44:52
+  Extraction End Timestamp   : 2026-12-07 16:44:54
+  Extraction Status          : SUCCESS
+  Number of Records Read     : 25
+  Number of Records Extracted: 25
+  Number of Records Rejected : 0
+  Extraction Window          : 2026-09-03 to 2026-11-23
+  Validation Results         : PASS
+  Error Message or Error Code: N/A
+  Extraction Duration        : 1.639s
+======================================================================
+
+======================================================================
+[2026-12-07 16:44:54] EXTRACTION & QUARANTINE SUMMARY
+  Run ID          : EXT-20261207-F82A43
+  Batch ID        : BATCH-20261207-41BDCD
+  Records         : read=1400, extracted=1400, quarantined=0
+  Quarantine file : C:\Users\David Emanuel\etl\ETL-PIPELINE-G4\extraction\output\quarantine.csv (0 records)
+  Rejection breakdown: no records quarantined
+  Rejection Rate  : 0.000%
+  Extraction Status: SUCCESS
+  Duration        : 1.81s
+======================================================================
